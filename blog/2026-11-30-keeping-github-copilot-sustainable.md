@@ -82,9 +82,11 @@ and puts the program at risk for everyone.
 A budget goes much further with a few habits. One CNCF team member cut their own
 spend by about a third while using Copilot more than before.
 
-- **Let Copilot choose the model.** Copilot Fusion and auto mode route each step
-  to a suitable model: a stronger one for planning, a cheaper one for routine
-  edits. Start there and override only when you need to.
+- **Let Copilot choose the model.**
+  [Copilot Fusion](https://docs.github.com/en/copilot/concepts/models/copilot-fusion)
+  and auto mode route each step to a suitable model: a stronger one for
+  planning, a cheaper one for routine edits. Start there and override only when
+  you need to.
 - **Match the model to the task.** Frontier models are for hard reasoning.
   Formatting, boilerplate, and simple lookups do not need them.
 - **Watch for runaway sessions.** Most of the largest bills we saw came from
@@ -92,7 +94,9 @@ spend by about a third while using Copilot more than before.
   times as much as one. Scope each run, set a time limit, and stop those that go
   off track.
 - **Check your own usage.** Check your usage and your quota by looking at the
-  Usage section of the Copilot Features setting panel.
+  Usage section of the
+  [Copilot Features](https://github.com/settings/copilot/features) setting
+  panel.
 - **Keep context small.** Short, focused sessions cost less and usually produce
   better results than one very long one.
 
