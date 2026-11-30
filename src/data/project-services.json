@@ -782,7 +782,7 @@
   {
     "id": "mend-renovate",
     "name": "Mend Renovate Cloud",
-    "category": "dev-tools",
+    "category": "security",
     "description": "Improve your dependency updates further, where CNCF projects are eligible to receive additional resource limits, concurrency and access to previously Enterprise-only Merge Confidence Workflows on Mend-hosted Renovate.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "vendor",
