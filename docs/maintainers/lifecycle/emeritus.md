@@ -32,8 +32,12 @@ Projects should define the inactivity window in governance documents.
 1. Open a transparent discussion in the project communication channel.
 2. Confirm status change with the maintainer when possible.
 3. Record the decision in project governance and maintainer-list docs.
-4. Update CNCF maintainer records in the project's `.project/maintainers.yaml`
-   file.
+4. Update CNCF maintainer records by following the
+   [maintainer records guide](/maintainers/lifecycle/maintainer-records/). For
+   `.project` projects, remove the maintainer from managed teams or move them to
+   an emeritus team with `managed: false`. For projects on the
+   [legacy maintainer list](https://github.com/cncf/foundation/blob/main/project-maintainers.csv),
+   update `project-maintainers.csv` by pull request.
 5. Announce the transition and thank the maintainer publicly.
 
 ## Recognition and Continuity

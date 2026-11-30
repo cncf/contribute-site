@@ -12,6 +12,12 @@ process. CNCF's public `.project` maintainer list is generated and should not be
 edited directly. LFID profile details and project governance documentation are
 separate records that maintainers must keep current independently.
 
+## Prerequisites
+
+- Permission to open a pull request in the project's `.project` repository, or
+  knowledge of the project's documented process for maintainer changes.
+- The GitHub handles or team names of the maintainers being added or removed.
+
 ## Update the Active Maintainer Roster
 
 1. Follow your project's documented process for approving maintainer changes.
@@ -30,17 +36,26 @@ describes the repository layouts and metadata format.
 
 ### Which Teams Are Included
 
-CNCF's active maintainer roster includes teams named `maintainers`,
-`project-maintainers`, or ending in `-maintainers`. A differently named team can
-be included by setting `managed: true`; `managed: false` excludes a team.
-Emeritus, alumni, past, and former maintainer teams are excluded from the active
-roster. Keep those people recognized in the project's public governance or
-maintainer documentation instead.
+Team names in `maintainers.yaml` are free-form. Teams are included in CNCF
+provisioning when `managed` is `true` or omitted; set `managed: false` to track
+a team, such as an emeritus or alumni team, without granting CNCF resources.
+Handle verification, mailing lists, Service Desk, and Copilot seats apply only
+to managed teams.
 
-Service Desk membership is handled separately. A `servicedesk`, `service-desk`,
-or `service_desk` team can limit access to a subset of active maintainers. Each
-person listed there must also belong to an included maintainer team. Without a
-Service Desk team, all active maintainers of an eligible project are included.
+Each maintainer entry must include at least one managed team with at least one
+member. To remove a former maintainer from active provisioning, remove them from
+the managed teams or move them to a team with `managed: false`. Keep emeritus
+and alumni recognition in the project's public governance or maintainer
+documentation.
+
+Service Desk membership is handled separately. By default, every maintainer of a
+qualifying project gets a seat. A `servicedesk`, `service-desk`, or
+`service_desk` team can limit access to a subset of those maintainers. A handle
+must appear in both an included maintainer team and the Service Desk team;
+handles listed only under the Service Desk team are ignored. Without a Service
+Desk team, all active maintainers of the project are included. An empty Service
+Desk team, or one that lists no current maintainers, warns without revoking
+existing access.
 
 ## Keep Other Records Current
 
@@ -61,5 +76,9 @@ maintainer or governance documentation are separate records:
 
 Projects that have not moved to `.project` remain in the
 [legacy maintainer list](https://github.com/cncf/foundation/blob/main/project-maintainers.csv).
-Do not add new projects to that legacy file; contact CNCF staff to have a
-project's maintainer records set up.
+Existing maintainers can update their entry in `project-maintainers.csv` by pull
+request, then email
+[cncf-maintainer-changes@cncf.io](mailto:cncf-maintainer-changes@cncf.io) or
+raise a Service Desk ticket so CNCF mailing-list access can be updated. Do not
+add new projects to the legacy file; contact CNCF staff to have a project's
+maintainer records set up.

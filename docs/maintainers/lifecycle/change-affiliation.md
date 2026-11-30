@@ -18,7 +18,10 @@ title: Change Affiliation
   [CNCF .project maintainer list](https://github.com/cncf/foundation/blob/main/project-maintainers-.project.csv).
 - If your project is still on the
   [legacy maintainer list](https://github.com/cncf/foundation/blob/main/project-maintainers.csv),
-  follow the project's existing update process for that list. Access to CNCF
-- Service Desk, project maintainer mailing lists, and other CNCF services is
-  controlled through the maintainer's GitHub handle in their project's
-  `maintainers.yaml` and their information in their LFID profile.
+  update your entry there by pull request, then email
+  [cncf-maintainer-changes@cncf.io](mailto:cncf-maintainer-changes@cncf.io) or
+  raise a Service Desk ticket so CNCF mailing-list access can be updated.
+- For `.project` projects, access to CNCF Service Desk, project maintainer
+  mailing lists, and other CNCF services is controlled by the managed teams in
+  the project's `.project/maintainers.yaml` and your LFID profile. For legacy
+  projects, update the legacy list and contact CNCF as described above.

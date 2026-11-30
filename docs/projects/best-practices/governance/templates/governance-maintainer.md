@@ -232,10 +232,9 @@ majority of all Maintainers.
 
 The advantage of this approach is that your project can be extremely flexible
 about where and how votes are held since there's little danger of deliberate
-exclusion.
-If you instead want to hold votes based on a count of participants, you'll need
-to be very prescriptive about where votes can be held, what notice is required,
-and how long they need to be open.
+exclusion. If you instead want to hold votes based on a count of participants,
+you'll need to be very prescriptive about where votes can be held, what notice
+is required, and how long they need to be open.
 
 We also advise reserving 2/3 votes to things that require substantial
 deliberation, such as removing a maintainer or changing the charter. Otherwise,
