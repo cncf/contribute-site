@@ -212,10 +212,13 @@ For KubeCon + CloudNativeCon's (KCCN) Europe and North America — the following
 - No project announcements
   - Even if a project has passed a vote, if they have not announced and officially moved levels, they will not be included as an incubating or graduated project.
 
+**1st week following the event**
+
+- The week immediately following KCCN is commonly reserved as a recovery and digest period for attendees, event staff, community members, and TOC.
+
 **2nd week following the event**
 
 - Voting for projects who completed public comment may open and commence.
-- The week immediately following KCCN is commonly reserved as a recovery and digest period for attendees, event staff, community members, and TOC.
 
 The above freeze only applies to KCCN NA and EU. Other events will be subject to the TOC members' availability who are expected to regularly check in with the projects. TOC members may choose to continue working with projects on due diligence within the weeks before and after KCCN subject to their and others' availability. Projects should take all of this into account when planning completion of their due diligence. We ask projects to be understanding and considerate of our availability constraints around KCCN and remind everyone that the TOC is not a full-time body, we have primary work commitments in addition to our involvement on the TOC and any projects, TAGs, or community groups we are involved in.
 
@@ -248,6 +251,8 @@ A: Projects are strongly encouraged to meet with their TAG to receive feedback o
 ### Project resources and guide posts
 
 The TOC, with support from the [Technical Advisory Groups](/community/tags/), have a wide variety of resources available to assist projects.  Current and aspiring maintainers of cloud native projects can find a lot of information and templates on [contribute.cncf.io/maintainers](/maintainers/). The TOC also maintains [project Guide Posts](https://github.com/cncf/toc/blob/main/resources/project_guideposts.md) - a collection of guiding points that have assisted cloud native projects as they grow and mature in the ecosystem. These are not requirements for moving levels, those may be found in the respective application issue templates ([Incubation](https://github.com/cncf/toc/blob/main/.github/ISSUE_TEMPLATE/template-incubation-application.md), [Graduation](https://github.com/cncf/toc/blob/main/.github/ISSUE_TEMPLATE/template-graduation-application.md)). The [Guide Posts](https://github.com/cncf/toc/blob/main/resources/project_guideposts.md) are resources for projects to leverage that are beneficial in meeting or exceeding the criteria defined.
+
+Projects that are adding, documenting or archiving subprojects can find answers to common questions in the [Subprojects in CNCF Projects FAQ](./subprojects.md).
 
 Additionally, projects interested in preparing to apply to move levels are encouraged to pursue the following activities as the resulting artifacts can and often are leveraged in the TOC's completion of the Due Diligence in lieu of certain sections of the DD.
 
