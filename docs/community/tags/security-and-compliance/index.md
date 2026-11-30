@@ -2,8 +2,9 @@
 title: TAG Security and Compliance
 tags:
   - security-and-compliance
-  - tag
   - security
+  - compliance
+  - tag
 ---
 
 # TAG Security and Compliance
@@ -20,7 +21,7 @@ Security Hygiene, Policy-as-Code, Compliance, Auditing, Threat Modeling, Secure 
 
 | Name | GitHub | Organization | Term |
 |------|--------|--------------|------|
-| Evan Anderson | [@evankanderson](https://github.com/evankanderson) | Custcodian | 2025-07-01 to 2026-06-30 |
+| Evan Anderson | [@evankanderson](https://github.com/evankanderson) | Custcodian | 2026-06-09 to 2028-06-30 |
 | John Kjell | [@jkjell](https://github.com/jkjell) | Control-Plane.io | 2025-07-02 to 2027-06-30 |
 | Marina Moore | [@mnm678](https://github.com/mnm678) | Edera | 2025-07-01 to 2027-06-30 |
 
@@ -28,17 +29,17 @@ Security Hygiene, Policy-as-Code, Compliance, Auditing, Threat Modeling, Secure 
 
 | Name | GitHub | Organization | Term |
 |------|--------|--------------|------|
-| Brandt Keller | [@brandtkeller](https://github.com/brandtkeller) | Defense Unicorns | 2025-07-02 to 2026-06-30 |
-| Eddie Knight | [@eddie-knight](https://github.com/eddie-knight) | Sonatype | 2025-07-01 to 2026-06-30 |
-| Jennifer Power | [@jpower432](https://github.com/jpower432) | Red Hat | 2025-07-02 to 2026-06-30 |
+| Andrew McNamara | [@arewm](https://github.com/arewm) | Red Hat | 2026-07-07 to 2028-07-06 |
 | Justin Cappos | [@JustinCappos](https://github.com/JustinCappos) | New York University | 2025-07-02 to 2027-06-30 |
-| Michael Lieberman | [@mlieberman85](https://github.com/mlieberman85) | Kusari | 2025-07-02 to 2026-06-30 |
-| Yoshiyuki Tabata | [@y-tabata](https://github.com/y-tabata) | Hitachi | 2025-07-02 to 2026-06-30 |
+| Maxime Coquerel | [@zigmax](https://github.com/zigmax) | - | 2026-07-07 to 2028-07-06 |
+| Sherine Khoury | [@sherine-k](https://github.com/sherine-k) | - | 2026-07-07 to 2028-07-06 |
+| Shuting Zhao | [@realshuting](https://github.com/realshuting) | Nirmata | 2026-07-07 to 2028-07-06 |
+| Yoshiyuki Tabata | [@y-tabata](https://github.com/y-tabata) | Hitachi | 2026-07-07 to 2028-07-06 |
 
 ### TOC Liaisons
 
-- Faseela K ([@kfaseela](https://github.com/kfaseela))
-- Jeremy Rickard ([@jeremyrickard](https://github.com/jeremyrickard))
+- Karena Angell ([@angellk](https://github.com/angellk))
+- Mario Fahlandt ([@mfahlandt](https://github.com/mfahlandt))
 
 ## Meetings
 
@@ -46,6 +47,7 @@ Security Hygiene, Policy-as-Code, Compliance, Auditing, Threat Modeling, Secure 
 
 - **Calendar**: [View and join meetings](https://zoom-lfx.platform.linuxfoundation.org/meetings/tag-security-and-compliance?view=list)
 - **Recordings**: [YouTube Channel](https://www.youtube.com/@CNCFTAGSecurityandCompliance)
+- **Meeting Notes**: [View notes](https://docs.google.com/document/d/1M4bPKmjothdFFnhV3ox7uiur50faDDh909UlEpdk5JQ/edit?tab=t.0)
 
 All meetings are open to the public. No registration required - simply join the meeting from the calendar link.
 
@@ -131,14 +133,47 @@ Protecting the software supply chain:
 
 ### Security Assessments
 
-The Security Assessments subproject conducts comprehensive security reviews of CNCF projects.
+The TAG-Security Security Assessment Subproject is designed to accelerate
+the adoption of cloud native technologies based on the below goals and
+assumptions:
 
-- **Project Reviews**: In-depth security assessments
-- **Self-Assessments**: Helping projects assess their own security
-- **Threat Modeling**: Identifying project-specific threats
-- **Recommendations**: Actionable security improvements
+1. Reduce risk across the ecosystem
+
+   The primary goal is to minimize the risk of malicious attacks and
+   accidental privacy breaches. This process achieves this in two ways:
+
+    * Improve detection and resolution of vulnerabilities through a clear
+      communication process.
+    * Enhance domain expertise in participating projects via collaborative
+      assessments.
+
+2. Accelerate adoption of cloud native technologies
+
+   Security assessments are essential but time-intensive processes that
+   each company, organization, and project must perform to meet their
+   unique commitments to users and stakeholders. In open source, finding
+   security-related information can be overwhelmingly difficult and
+   time-consuming. The CNCF TAG-Security Security Assessment Process,
+   hereafter “TSSA” Process, aims to enhance the discovery of security
+   information and streamline internal and external assessments in multiple
+   ways:
+
+    * Consistent documentation to reduce assessment time.
+    * Baseline of security information to minimize Q&A.
+    * A clear security profile rubric for organizations to align their
+      risk profiles with the project’s and allocate resources effectively
+      (for assessment and needed project contribution).
+    * Structured metadata for navigation, grouping, and cross-linking.
+
+This process is expected to raise awareness of how open source projects
+impact cloud native security; however, separate activities may be needed
+to achieve that purpose using materials generated by the TSSA, known as
+artifacts or the TSSA package.
 
 [Learn more about Security Assessments](./operations/index.md)
+
+- **Subproject Leads**: Justin Cappos ([@JustinCappos](https://github.com/JustinCappos)), Eddie Knight ([@eddie-knight](https://github.com/eddie-knight))
+- [Mailing List](https://lists.cncf.io/g/cncf-tag-security-and-compliance)
 
 ## Initiatives
 
@@ -191,7 +226,7 @@ Help conduct security assessments of CNCF projects:
 
 ## Resources
 
-- [Charter](https://github.com/cncf/toc/blob/main/tags/tag-security-and-compliance/charter.md)
+- [Charter](charter.md)
 - [TAG Governance](../../governance/tech-group-governance.md)
 - [CNCF TOC Repository](https://github.com/cncf/toc)
 - [All TAGs](../index.md)

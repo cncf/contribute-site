@@ -3,6 +3,8 @@ title: KubeCon
 description: Everything you need to know about KubeCon and CloudNativeCon
 ---
 
+The [Cloud Native Computing Foundation's flagship conference](https://www.cncf.io/kubecon-cloudnativecon-events/) gathers adopters and technologists from leading open source and cloud native communities.
+
 ## **Why Attend as a Maintainer? 🤝**
 
 As a CNCF project maintainer, KubeCon is more than just a conference; it's your community's home base. It’s the single best place to accelerate your project's growth, expand your professional network, and get inspired.
@@ -13,7 +15,7 @@ As a CNCF project maintainer, KubeCon is more than just a conference; it's your 
 -   **Ecosystem Integration:** Connect with maintainers from other CNCF projects to foster collaboration and build powerful integrations. Find your project's next great synergy in the hallway track.
 -   **CNCF Resources:** The CNCF Teams are on site, a perfect opportunity to ensure you're taking advantage of all of the benefits CNCF Member Companies donate to CNCF Projects
 
-![kubecon](https://github.com/user-attachments/assets/68c717d3-071d-4372-a0bd-8b6afdb31765)
+![CNCF maintainers at KubeCon](/images/kubecon-maintainer-benefits.png)
 
 ### **Supercharge Your Career**
 -   **Networking:** Build relationships with engineering leaders, cloud native pioneers, and potential employers or collaborators from around the globe.

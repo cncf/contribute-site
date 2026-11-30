@@ -23,6 +23,11 @@ idvoretskyi:
   url: https://github.com/idvoretskyi
   image_url: https://github.com/idvoretskyi.png
   email: ihor@cncf.io
+  socials:
+    bluesky: idvoretskyi.bsky.social
+    github: idvoretskyi
+    linkedin: idvoretskyi
+    x: idvoretskyi
 jeefy:
   name: Jeffrey Sica
   page: true
@@ -62,4 +67,71 @@ nate-double-u:
   email: natew@cncf.io
   socials:
     github: nate-double-u
+    linkedin: nate-double-u
     mastodon: https://mstdn.ca/@natew
+riaankleinhans:
+  name: Riaan Kleinhans
+  page: true
+  title: Technical Program Manager
+  image_url: https://github.com/riaankleinhans.png
+  email: todo
+  socials:
+    github: riaankleinhans
+    linkedin: riaankleinhans
+robertkielty:
+  name: Robert Kielty
+  page: true
+  title: Projects Team
+  image_url: https://github.com/robertkielty.png
+  email: todo
+  socials:
+    github: robertkielty
+    linkedin: rkielty
+sonupreetam:
+  name: Sonu Preetam
+  page: true
+  title: Product Security Engineer
+  image_url: https://github.com/sonupreetam.png
+  socials:
+    github: sonupreetam
+    linkedin: sonupreetam
+jpower432:
+  name: Jennifer Power
+  page: true
+  title: Principal Product Security Engineer
+  image_url: https://github.com/jpower432.png
+  socials:
+    github: jpower432
+hbraswelrh:
+  name: Hannah Braswell
+  page: true
+  title: Associate Product Security Engineer
+  image_url: https://raw.githubusercontent.com/hbraswelrh/hbraswelrh/main/hbraswel%40redhat.com.JPG
+  socials:
+    github: hbraswelrh
+    linkedin: hannah-braswell-414887221
+eddie-knight:
+  name: Eddie Knight
+  page: true
+  title: Founder
+  image_url: https://github.com/eddie-knight.png
+  socials:
+    github: eddie-knight
+    linkedin: knight1776
+angellk:
+  name: Karena Angell
+  page: true
+  title: CNCF TOC Chair
+  url: https://github.com/angellk
+  image_url: https://github.com/angellk.png
+  socials:
+    github: angellk
+    linkedin: karenaangell
+eliza-power:
+  name: Eliza Power
+  page: true
+  title: Senior Manager of Marketing Communications
+  image_url: https://raw.githubusercontent.com/cncf/people/main/images/eliza-power.jpg
+  socials:
+    github: eliza-power
+    linkedin: eliza-power-413809219

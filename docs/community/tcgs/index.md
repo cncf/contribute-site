@@ -30,7 +30,7 @@ Technical Community Groups enable the community to:
 
 ## Current TCGs
 
-The CNCF currently has three active Technical Community Groups:
+The CNCF currently has four active Technical Community Groups:
 
 ### Artificial Intelligence
 
@@ -39,6 +39,16 @@ Focused on artificial intelligence and machine learning in cloud native environm
 **Topics**: AI/ML infrastructure, model serving, training at scale, MLOps, AI governance
 
 - [Learn more →](./artificial-intelligence/index.md)
+
+---
+
+### Environmental Sustainability
+
+Continuing the work of the former TAG Environmental Sustainability, advocating for and developing environmental sustainability initiatives in cloud native technologies.
+
+**Topics**: Energy and carbon metrics, sustainability tooling (Kepler), Green Reviews, sustainability advocacy
+
+- [Learn more →](./environmental-sustainability/index.md)
 
 ---
 
@@ -82,7 +92,7 @@ TCGs have minimal governance requirements compared to TAGs:
 
 TCGs leverage the CNCF Community Groups infrastructure:
 
-- **Bevy Platform**: Community group pages on [community.cncf.io](https://community.cncf.io)
+- **Open Community Groups Platform**: Community group pages on [community.cncf.io](https://community.cncf.io)
 - **Slack Channels**: Dedicated channels on CNCF Slack
 - **Mailing Lists**: For announcements and asynchronous discussion
 - **GitHub**: For tracking initiatives and deliverables
@@ -202,7 +212,7 @@ All TCGs must meet basic requirements:
 
 - **Website**: [community.cncf.io](https://community.cncf.io)
 - **GitHub**: [cncf/communitygroups](https://github.com/cncf/communitygroups)
-- **Organizer Guide**: [Organizer Roles and Responsibilities](https://github.com/cncf/communitygroups/blob/main/organizer_roles.md)
+- **Organizer Guide**: [Organizer Roles and Responsibilities](https://github.com/cncf/communitygroups/blob/main/organizers.md)
 
 ### Governance
 

@@ -8,18 +8,30 @@ CNCF Community Awards will reward the community members, developers and advocate
 
 We traditionally have the following awards, rewarded at different times of each calendar year:
 
+- **Lifetime Achievement**: This Award is presented to longtime contributors who have significantly influenced cloud native technologies and demonstrated sustained commitment to the ecosystem. This award honors individuals whose efforts over the past decade have been instrumental in shaping and supporting the CNCF communities.
 - **Top Committer**: This award recognizes excellence in technical contributions to CNCF and its hosted projects. The CNCF Top Committer has made key commits to projects and, more importantly, contributes in a way that benefits the project as a whole.
 - **Top End User**: The special award for the [CNCF End User Community](https://www.cncf.io/enduser/) representatives in recognition of major contributions to the cloud native ecosystem. All end users can be nominated, but end user members can not win two consecutive years in a row.
-- **Lorem Ipsum (prev. Top Documentarian)** (since 2021): This award recognizes excellence in documentation contributions to CNCF and its projects. Excellent technical documentation is one of the best ways projects can lower the barrier to contribution.
+- **Lorem Ipsum** (Previously Top Documentarian, since 2021): This award recognizes excellence in documentation contributions to CNCF and its projects. Excellent technical documentation is one of the best ways projects can lower the barrier to contribution.
 - **Chop Wood Carry Water Award**: This award is given to community members helping behind the scenes, dedicating countless hours to open source projects, hosting and building community meetups, and often completing thankless tasks for the benefit of the community.
 - **The TAGGIE**: This award is presented to the person who has done the most to advance CNCF’s [Technical Advisory Groups](https://github.com/cncf/toc/tree/main/tags) (TAGs). TAGs scale contributions by the CNCF technical and user community, while retaining integrity and increasing quality in support of CNCF’s mission of making cloud native ubiquitous.
+- **Small but Mighty**: This award recognizes the company or organization in the community with the largest impact. CNCF is made up of hundreds of thousands of individuals and organizations, each providing valuable contributions, but this award is presented to an organization punching above its weight.
 
 ## Table of contents
 
-- [CNCF Community Awards](#cncf-community-awards)
+- CNCF Community Awards
 - [Awarded](#awarded)
+  - [2026](#2026)
+    - [Top End User](#2026-top-end-user)
+    - [Outstanding Mentor](#2026-outstanding-mentor)
+    - [The TAGGIE](#2026-the-taggie)
   - [2025](#2025)
-    - [Top End User](#2025-top-end-user)
+    - [Top End Users](#2025-top-end-users)
+    - [Lifetime Achievement](#2025-lifetime-achievement)
+    - [Top Committer](#2025-top-committer)
+    - [Lorem Ipsum (Previously Top Documentarian)](#2025-lorem-ipsum-previously-top-documentarian)
+    - [Chop Wood Carry Water](#2025-chop-wood-carry-water)
+    - [The TAGGIE](#2025-the-taggie)
+    - [Outstanding Mentor](#2025-outstanding-mentor)
   - [2024](#2024)
     - [Top End User](#2024-top-end-user)
     - [Lifetime Achievement](#2024-lifetime-achievement)
@@ -71,10 +83,65 @@ We traditionally have the following awards, rewarded at different times of each 
 
 ## Awarded
 
+### 2026
+
+#### 2026 Top End User
+
+- [SNCF](https://www.sncf-voyageurs.com/en/)
+
+#### 2026 Outstanding Mentor
+
+- [Hung-Ying Tai (hydai)](https://www.linkedin.com/in/hydai/)
+
+#### 2026 The TAGGIE
+
+- [Brandt Keller](https://www.cncf.io/people/ambassadors/?p=brandt-keller)
+- [Carol Valencia](https://www.linkedin.com/in/dylandanielpage/)
+- [Dylan Page](https://www.linkedin.com/in/dylandanielpage/)
+- [Josh Gavant](https://www.cncf.io/people/ambassadors/?p=josh-gavant)
+- [Yoshiyuki Tabata](https://www.cncf.io/people/ambassadors/?p=yoshiyuki-tabata)
+
 ### 2025
 
-#### 2025 Top End User
-  - [Ant Group](https://www.cncf.io/announcements/2025/04/03/cloud-native-computing-foundation-announces-ant-group-as-the-top-end-user-award-winner/)
+#### 2025 Top End Users
+
+- [ANT Group](https://www.cncf.io/announcements/2025/04/03/cloud-native-computing-foundation-announces-ant-group-as-the-top-end-user-award-winner/)
+- [Michelin](https://www.cncf.io/announcements/2025/11/12/cncf-honors-innovators-and-defenders-with-2025-community-awards-at-kubecon-cloudnativecon-north-america/)
+
+#### 2025 Lifetime Achievement
+
+Dawn Chen ([dchen1107](https://github.com/dchen1107))
+Kevin Wang ([kevin-wangzefeng](https://github.com/kevin-wangzefeng))
+
+#### 2025 Top Committer
+
+John Howard ([howardjohn](https://github.com/howardjohn))
+
+#### 2025 Lorem Ipsum (Previously Top Documentarian)
+
+- Aidan Delaney ([AidanDelaney](https://github.com/AidanDelaney))
+- Seokho Son ([seokho-son](https://github.com/seokho-son))
+- Tiffany Hrabusa ([tiffany76](https://github.com/tiffany76))
+
+#### 2025 Chop Wood Carry Water
+
+- Daniel Hawton ([dhawton](https://github.com/dhawton))
+- Han Kang ([logicalhan](https://github.com/logicalhan))
+- Janet Kuo ([janetkuo](https://github.com/janetkuo))
+- Lubomir I. Ivanov ([neolit123](https://github.com/neolit123))
+- Mario Jason Braganza ([jasonbraganza](https://github.com/jasonbraganza))
+- Yuichi Nakamura ([yuichi-nakamura](https://github.com/yuichi-nakamura))
+
+#### 2025 The TAGGIE
+
+- Dawn Foster ([geekygirldawn](https://github.com/geekygirldawn))
+- Leo Pahlke ([leonardpahlke](https://github.com/leonardpahlke))
+- Marina Moore ([mnm678](https://github.com/mnm678))
+- Mauricio Salatino ([salaboy](https://github.com/salaboy))
+
+#### 2025 Outstanding Mentor
+
+Lee Calcote ([leecalcote](https://github.com/leecalcote))
 
 ### 2024
 
@@ -285,7 +352,7 @@ Nancy Chauhan ([Nancy-Chauhan](https://github.com/Nancy-Chauhan))
 #### 2018 Top End User
 
 - [Bloomberg](https://www.cncf.io/announcement/2018/05/02/cloud-native-computing-foundation-announces-bloomberg-as-winner-of-top-end-user-award/)
-- [JD.com](https://www.cncf.io/announcement/2018/11/14/jd-wins-top-end-user-award/)
+- [JD.com](https://web.archive.org/web/20191208055312/https://www.cncf.io/announcement/2018/11/14/jd-wins-top-end-user-award/)
 
 ### 2017
 
