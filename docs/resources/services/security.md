@@ -87,7 +87,7 @@ fuzzing:
 - A CNCF [FOSSA](https://fossa.com/) instance and CNCF [Snyk](https://snyk.io/)
   tenancy for license and vulnerability scanning
 - LFX Security
-- [Kusari Inspector](https://docs.kusari.cloud/docs/Inspector/) for dependency
+- [Kusari Inspector](https://docs.kusari.cloud/Inspector/) for dependency
   visibility
 - [Minder](https://github.com/mindersec), an OpenSSF project, for consistent
   repository security settings

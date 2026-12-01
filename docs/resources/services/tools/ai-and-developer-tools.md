@@ -24,7 +24,10 @@ request each tool.
 
 ## What if I want to use a tool that isn't listed?
 
-Projects are welcome to use their own tools. The CNCF is a strong supporter of
-choice and flexibility. If you want the CNCF to officially support a new tool,
-file a ticket with the [Service Desk](https://servicedesk.cncf.io) and we will
-see what we can do to help.
+Projects are welcome to choose the tools and services that best meet their
+needs. When considering a new tool or service, we encourage you to open a
+[CNCF Service Desk](https://servicedesk.cncf.io) ticket so staff can help
+coordinate Linux Foundation legal review and the
+[partnership process](https://www.linuxfoundation.org/projects/partnerships).
+You don't need to navigate these steps yourself. CNCF staff will work with you
+and the provider to support your project's needs.

@@ -27,7 +27,7 @@ CNCF projects, TAGs, and SIGs.
 
 | Event                                                                         | Proposals due                                    | Notifications |
 | ----------------------------------------------------------------------------- | ------------------------------------------------ | ------------- |
-| KubeCon + CloudNativeCon Europe 2027 or Open Source Summit North America 2027 | Closed                                           | —             |
+| KubeCon + CloudNativeCon Europe 2027 or Open Source Summit North America 2027 | Closed                                           | -             |
 | KubeCon + CloudNativeCon North America 2027 or Open Source Summit Europe 2027 | March 2027                                       | April 2027    |
 | Virtual project events                                                        | 6 or more months before the requested event date | Rolling       |
 

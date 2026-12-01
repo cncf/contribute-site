@@ -33,8 +33,7 @@ If your CNCF project is affected by
 [Docker Hub rate limits](https://www.docker.com/increase-rate-limits), request
 Docker Sponsored Open Source access through the
 [CNCF Service Desk](https://servicedesk.cncf.io). CNCF staff handle the rest
-through CNCF's standing partnership with Docker. Do not apply directly to
-Docker. See the
+through CNCF's standing partnership with Docker. See the
 [application guide](/blog/2026/01/15/docker-sponsored-open-source-program) for
 eligibility and renewal details.
 
