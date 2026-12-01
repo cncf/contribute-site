@@ -111,7 +111,7 @@
     "id": "docker",
     "name": "Docker Sponsored Open Source",
     "category": "infrastructure",
-    "description": "Docker's Sponsored Open Source (DSOS) program provides unlimited Docker Hub image pulls, security tools, and support.",
+    "description": "Docker's Sponsored Open Source (DSOS) program provides unlimited Docker Hub image pulls, security tools, and support. Open a CNCF Service Desk ticket; CNCF staff handle the application with Docker.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://www.cncf.io/announcements/2025/09/18/cncf-expands-infrastructure-support-for-project-maintainers-through-partnership-with-docker/",

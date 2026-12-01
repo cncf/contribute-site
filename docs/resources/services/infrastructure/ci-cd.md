@@ -10,13 +10,13 @@ possible.
 
 ## Available options
 
-| Option                                     | What you get                                                                                                                                                                                         | How to get it                                                                 |
-| ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| GitHub Actions on CNCF's GitHub Enterprise | Larger runners, and runners hosted across environments using [Actions Runner Controller](https://github.com/actions/actions-runner-controller)                                                       | [CNCF Service Desk](https://servicedesk.cncf.io)                              |
-| [Prow GitHub Actions][pga]                 | Prow-style chat-ops (`/lgtm`, `/approve`, `/retest`, `/ok-to-test`), reviewers from OWNERS files, automatic merging, and label sync, running as a GitHub Actions workflow. Maintained by CNCF staff. | Add the workflow to your repository. See [Get started](#prow-github-actions). |
-| [Prow][prow]                               | The Kubernetes-based CI system used by Kubernetes                                                                                                                                                    | [CNCF Service Desk](https://servicedesk.cncf.io)                              |
-| Docker Sponsored Open Source               | Removes Docker Hub rate limits and adds registry, security, and support services.                                                                                                                    | [CNCF Service Desk](https://servicedesk.cncf.io)                              |
-| Other CI platforms                         | Projects may use the platform that fits their needs                                                                                                                                                  | [CNCF Service Desk](https://servicedesk.cncf.io)                              |
+| Option                                     | What you get                                                                                                                                                                                         | How to get it                                                                                                  |
+| ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| GitHub Actions on CNCF's GitHub Enterprise | Larger runners, and runners hosted across environments using [Actions Runner Controller](https://github.com/actions/actions-runner-controller)                                                       | [CNCF Service Desk](https://servicedesk.cncf.io)                                                               |
+| [Prow GitHub Actions][pga]                 | Prow-style chat-ops (`/lgtm`, `/approve`, `/retest`, `/ok-to-test`), reviewers from OWNERS files, automatic merging, and label sync, running as a GitHub Actions workflow. Maintained by CNCF staff. | Add the workflow to your repository. See [Get started](#prow-github-actions).                                  |
+| [Prow][prow]                               | The Kubernetes-based CI system used by Kubernetes                                                                                                                                                    | [CNCF Service Desk](https://servicedesk.cncf.io)                                                               |
+| Docker Sponsored Open Source               | Removes Docker Hub rate limits and adds registry, security, and support services.                                                                                                                    | Open a [CNCF Service Desk](https://servicedesk.cncf.io) ticket. CNCF staff handle the application with Docker. |
+| Other CI platforms                         | Projects may use the platform that fits their needs                                                                                                                                                  | [CNCF Service Desk](https://servicedesk.cncf.io)                                                               |
 
 ## Slow builds
 
@@ -29,10 +29,15 @@ on CNCF infrastructure.
 
 ## Docker Hub rate limits
 
-The CNCF has an agreement with Docker so that
-[Docker Hub rate limits](https://www.docker.com/increase-rate-limits) can be
-eliminated for CNCF projects. If your project is affected, follow the
-[Docker Sponsored Open Source application guide](/blog/2026/01/15/docker-sponsored-open-source-program).
+If your CNCF project is affected by
+[Docker Hub rate limits](https://www.docker.com/increase-rate-limits), request
+Docker Sponsored Open Source access through the
+[CNCF Service Desk](https://servicedesk.cncf.io). CNCF staff handle the rest
+through CNCF's standing partnership with Docker. Do not apply directly to
+Docker. See the
+[application guide](/blog/2026/01/15/docker-sponsored-open-source-program) for
+eligibility and renewal details.
+
 [Docker Hardened Images](https://docs.docker.com/dhi/) are free to use without
 applying to the program.
 
