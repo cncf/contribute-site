@@ -1,4 +1,5 @@
 ---
+sidebar_position: 5
 title: Mentorship
 description: LFX Mentorship and Google Summer of Code for CNCF projects
 ---

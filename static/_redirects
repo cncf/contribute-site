@@ -176,5 +176,28 @@
 # ============================================================================
 # Resources refresh: pages merged into topic pages
 # ============================================================================
-/resources/services/cncf-support /resources/services/governance-and-legal/ 301
-/resources/services/cncf-support/ /resources/services/governance-and-legal/ 301
+/resources/services/cncf-support /resources/services/governance/governance-and-legal/ 301
+/resources/services/cncf-support/ /resources/services/governance/governance-and-legal/ 301
+/resources/services/audits /resources/services/security/ 301
+/resources/services/audits/ /resources/services/security/ 301
+/resources/services/technical-writing /resources/services/growth/documentation-and-design/ 301
+/resources/services/technical-writing/ /resources/services/growth/documentation-and-design/ 301
+/resources/services/outreach-events /resources/services/growth/events/ 301
+/resources/services/outreach-events/ /resources/services/growth/events/ 301
+/resources/services/credly /resources/services/growth/community-and-training/ 301
+/resources/services/domains /resources/services/governance/governance-and-legal/ 301
+/resources/services/governance-and-legal /resources/services/governance/governance-and-legal/ 301
+/resources/services/funding-and-operations /resources/services/governance/funding-and-operations/ 301
+/resources/services/maturity-and-end-users /resources/services/governance/maturity-and-end-users/ 301
+/resources/services/source-control /resources/services/infrastructure/source-control/ 301
+/resources/services/ci-cd /resources/services/infrastructure/ci-cd/ 301
+/resources/services/cloud-infrastructure /resources/services/infrastructure/cloud-infrastructure/ 301
+/resources/services/ai-and-developer-tools /resources/services/tools/ai-and-developer-tools/ 301
+/resources/services/claude-ultra-faq /resources/services/tools/claude-ultra-faq/ 301
+/resources/services/communication-and-collaboration /resources/services/tools/communication-and-collaboration/ 301
+/resources/services/marketing /resources/services/growth/marketing/ 301
+/resources/services/documentation-and-design /resources/services/growth/documentation-and-design/ 301
+/resources/services/community-and-training /resources/services/growth/community-and-training/ 301
+/resources/services/mentorship /resources/services/growth/mentorship/ 301
+/resources/services/project-support /resources/support/ 301
+/resources/todogroup_resources /resources/services/lf-ecosystem/ 301

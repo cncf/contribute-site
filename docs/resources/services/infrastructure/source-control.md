@@ -1,4 +1,5 @@
 ---
+sidebar_position: 1
 title: Source Control
 description:
   GitHub Enterprise, organization management, and maintainer records for CNCF
@@ -12,7 +13,8 @@ description:
 CNCF projects can use the CNCF's GitHub Enterprise account, so they benefit from
 a paid GitHub plan at no cost. To have your organization added or to expand
 hosted runner capacity, file a [Service Desk](https://servicedesk.cncf.io)
-ticket. See [CI/CD](./ci-cd.md) for build capacity.
+ticket. See [CI/CD](/resources/services/infrastructure/ci-cd) for build
+capacity.
 
 ## GitHub project and team management
 
@@ -43,4 +45,4 @@ behalf.
 ## Project health checks
 
 [CLOMonitor](https://clomonitor.io/) checks project repositories against best
-practices. See [Project support](./project-support.md).
+practices. See [Project support](/resources/support).

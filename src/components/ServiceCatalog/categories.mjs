@@ -2,16 +2,13 @@ export const SERVICE_DESK_URL = 'https://servicedesk.cncf.io';
 
 // Display order of category sections.
 export const CATEGORIES = [
-  { id: 'dev-tools', label: 'Developer & AI tools' },
-  { id: 'ci-infra', label: 'CI/CD & infrastructure' },
-  { id: 'security', label: 'Security & compliance' },
-  { id: 'community', label: 'Community & collaboration' },
-  { id: 'program', label: 'Program management & insights' },
-  { id: 'legal', label: 'Legal' },
-  { id: 'docs-design', label: 'Documentation & design' },
-  { id: 'marketing', label: 'Marketing & communications' },
-  { id: 'events', label: 'Events' },
-  { id: 'training', label: 'Training & certification' },
+  { id: 'governance', label: 'Governance, legal & funding' },
+  { id: 'infrastructure', label: 'Infrastructure & CI/CD' },
+  { id: 'tools', label: 'Developer & AI tools' },
+  { id: 'security', label: 'Security' },
+  { id: 'community', label: 'Communication & collaboration' },
+  { id: 'support', label: 'Support & project health' },
+  { id: 'growth', label: 'Growth, events & training' },
 ];
 
 export const REQUEST_METHODS = [

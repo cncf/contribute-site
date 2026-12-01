@@ -20,7 +20,7 @@ fundraising efforts, including:
 - Security audits and code analysis support.
 - Three LFX Mentorship terms per year (Spring, Summer, Fall).
 
-See [Code Analysis & Audits](/resources/services/audits/) and the
+See [Code Analysis & Audits](/resources/services/security#fuzzing) and the
 [Contributor FAQ](/contributors/faq/) for current mentoring cadence details.
 
 :::
@@ -103,5 +103,5 @@ Always link prospective sponsors to official LF policy and platform terms.
 ## Related Resources
 
 - [Vendor Neutrality](/projects/best-practices/community/vendor-neutrality/)
-- [Outreach and Events](/resources/services/outreach-events/)
+- [Outreach and Events](/resources/services/growth/events)
 - [CNCF Services](/resources/services/)

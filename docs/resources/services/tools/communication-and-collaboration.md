@@ -1,4 +1,5 @@
 ---
+sidebar_position: 3
 title: Communication and Collaboration
 description:
   Chat, meetings, mailing lists, forums, and shared accounts for CNCF projects
@@ -35,4 +36,4 @@ recommend [Keybase](https://keybase.io/) or applying directly to
 ## Social media
 
 The CNCF can amplify your project news from its own channels. See
-[Marketing](./marketing.md).
+[Marketing](/resources/services/growth/marketing).

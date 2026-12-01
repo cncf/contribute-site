@@ -1,4 +1,5 @@
 ---
+sidebar_position: 2
 title: CI/CD
 description: CI resources and tooling CNCF provides to hosted projects
 ---

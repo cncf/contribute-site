@@ -1,4 +1,5 @@
 ---
+sidebar_position: 2
 title: Funding and Operations
 description: Funding, fiscal hosting, and back-office support for CNCF projects
 ---

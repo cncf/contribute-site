@@ -1,4 +1,5 @@
 ---
+sidebar_position: 1
 title: Governance and Legal
 description:
   Neutral governance, IP, licensing, and legal support for CNCF projects
@@ -19,7 +20,7 @@ the project away from it.
 - The [Technical Oversight Committee](https://github.com/cncf/toc) (TOC) and
   [TAGs](/community/tags) add technical guidance and the
   [maturity levels](https://www.cncf.io/projects/). See
-  [Maturity levels and end users](./maturity-and-end-users.md).
+  [Maturity levels and end users](/resources/services/governance/maturity-and-end-users).
 - CNCF staff can help you write or update governance documents such as
   `GOVERNANCE.md`, maintainer lists, and contributor ladders. See the
   [governance templates and best practices](/projects/best-practices) on this
@@ -72,5 +73,14 @@ Approved exceptions are listed on the
 
 ## Domains
 
-The LF owns project domains and renews them at no cost to the project. See
-[Domains](./domains.md).
+The CNCF neutrally manages and registers domains for projects. The Linux
+Foundation owns project domains and renews them at no cost to the project.
+
+- We will register the domain on your behalf. Please let us know one or more
+  that you’d like to register.
+- While
+  [.io isn’t expected to disappear soon](https://thenewstack.io/what-is-the-future-of-the-io-domain/),
+  we won’t register new .io domains.
+- gTLDs like .org, .net, .com, .dev, are preferred.
+- Please avoid premium domains due to cost of registration, renewal, and
+  transfer (if not registered by the CNCF).

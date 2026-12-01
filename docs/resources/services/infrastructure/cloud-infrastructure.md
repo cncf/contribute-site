@@ -1,4 +1,5 @@
 ---
+sidebar_position: 3
 title: Cloud Infrastructure
 description: Cloud hosting help and credits for CNCF projects
 ---

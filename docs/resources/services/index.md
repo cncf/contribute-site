@@ -1,6 +1,6 @@
 ---
+sidebar_position: 1
 title: Project Services
-weight: 1
 description: A collection of services offered to CNCF projects.
 ---
 
@@ -17,7 +17,7 @@ below to find a service and learn how to request it.
 - Services are shaped by regular maintainer [surveys][survey].
 - Projects may freely select their own tools. Staff can recommend tools or
   provide access, and most services are requested through a Service Desk ticket.
-- Browse the [Resources overview](../index.md) for the same services grouped by
+- Browse the [Resources overview](/resources) for the same services grouped by
   topic.
 - Cloud credits from Oracle and Akamai/Linode come from agreements with the
   Linux Foundation. Credits from other providers, such as AWS or GCP, can be

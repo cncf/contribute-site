@@ -1,4 +1,5 @@
 ---
+sidebar_position: 3
 title: Maturity Levels and End Users
 description:
   Technical oversight, the maturity model, and the CNCF End User Community
@@ -22,8 +23,9 @@ and a maturity signal that adopters and vendors recognize.
   adopters get a clear signal.
 
 Many services depend on maturity level. Sandbox projects are prioritized lower
-than Incubating and Graduated projects. See [Marketing](./marketing.md) and
-[Events](./outreach-events/index.md) for what changes at each level.
+than Incubating and Graduated projects. See
+[Marketing](/resources/services/growth/marketing) and
+[Events](/resources/services/growth/events) for what changes at each level.
 
 ## End user community
 
@@ -32,7 +34,7 @@ companies that run cloud native technology in production.
 
 - The End User Technical Advisory Board represents end users to the TOC and
   projects.
-- [End user case studies](./marketing.md) connect project adoption to business
-  outcomes.
+- [End user case studies](/resources/services/growth/marketing) connect project
+  adoption to business outcomes.
 - KubeCon + CloudNativeCon and other CNCF events put you in touch with end
   users.

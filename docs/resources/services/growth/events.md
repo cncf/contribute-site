@@ -1,17 +1,14 @@
 ---
-title: Event Services
-weight: 2
-description: Requestable Services available to Projects
+sidebar_position: 2
+title: Events
+description: Event opportunities for CNCF projects
 aliases:
-- /resources/project-services/outreach-events/
-
+  - /resources/project-services/outreach-events/
 ---
 
-## Marketing
+**Provided by:** the CNCF, produced with Linux Foundation Events.
 
-Marketing services for projects are designed to assist with the awareness of the project, increase project adoption, and increase contributors. CNCF has marketing resources to support the projects in the following areas:
-
-### Event Management
+## Event management
 
 Events are central to CNCF's strategic approach, fostering community growth through direct interactions and knowledge exchange. CNCF offers various participation avenues for projects:
 
@@ -20,7 +17,7 @@ Events are central to CNCF's strategic approach, fostering community growth thro
 | CNCF-hosted, Co-located Events, KubeCon + CloudNativeCon, and Open Source Summit Events | ✅ | ✅ | ✅ | - | - |
 | Virtual Only Events | ✅ | ✅ | ✅ | ✅ | ✅ |
 
-#### 2027 event proposals
+### 2027 event proposals
 
 CNCF-hosted co-located events take place alongside KubeCon + CloudNativeCon or
 Open Source Summit. Virtual events are half-day, single-track events open to all
@@ -67,7 +64,7 @@ CNCF projects, TAGs, and SIGs.
 
 :::
 
-#### KubeCon + CloudNativeCon Project Opportunities
+## KubeCon + CloudNativeCon project opportunities
 
 | Project Opportunity Type | TAGs | Graduated | Incubating | SIGs | Sandbox |
 | :----------------------: | :---: | :-------: | :--------: | :---: | :-----: |
@@ -76,21 +73,21 @@ CNCF projects, TAGs, and SIGs.
 | PR Support | ✅ | ✅ | ✅ | ✅ | - |
 | Maintainer session | - | ✅ | ✅ | - | - |
 
-We provide:
+For CNCF-hosted events we provide:
 
-* Full event planning and logistical support.
-* Integrated marketing and communication plan, including an event website, communications, and marketing of the event.
-* Obtaining sponsors for the event.
-* Media introductions.
+- Full event planning and logistical support.
+- Integrated marketing and communication plan, including an event website, communications, and marketing of the event.
+- Obtaining sponsors for the event.
+- Media introductions.
 
 Additional ways projects and project maintainers can participate in events:
 
-* Submissions for call-for-proposals at KubeCon + CloudNativeCon are encouraged to discuss their use of CNCF projects.
-* CNCF sponsors industry and [Linux Foundation events](https://events.linuxfoundation.org/) each year, often with a booth. We encourage project maintainers to join CNCF in our participation to meet with the event attendees and talk about your project.
-** Project contributors are welcome to use our booth as a "home base" for meeting colleagues.
-* Connect to our worldwide network of [Cloud Native Community Groups](https://community.cncf.io/) and [Ambassadors](https://www.cncf.io/people/ambassadors/) to raise awareness of your project.
-* Travel funding is available for your non-corporate-backed developers. Please visit our most recent events' need-based scholarship page to learn about eligibility.
-* At events, we promote all CNCF projects and help connect users and developers to our projects.
+- Submissions for call-for-proposals at KubeCon + CloudNativeCon are encouraged to discuss their use of CNCF projects.
+- CNCF sponsors industry and [Linux Foundation events](https://events.linuxfoundation.org/) each year, often with a booth. We encourage project maintainers to join CNCF in our participation to meet with the event attendees and talk about your project.
+  - Project contributors are welcome to use our booth as a "home base" for meeting colleagues.
+- Connect to our worldwide network of [Cloud Native Community Groups](https://community.cncf.io/) and [Ambassadors](https://www.cncf.io/people/ambassadors/) to raise awareness of your project.
+- Travel funding is available for your non-corporate-backed developers. Please visit our most recent events' need-based scholarship page to learn about eligibility.
+- At events, we promote all CNCF projects and help connect users and developers to our projects.
 
 ## Contact
 
