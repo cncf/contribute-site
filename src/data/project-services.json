@@ -50,15 +50,6 @@
     "requestUrl": "https://sourcegraph.com/supporting-the-cncf"
   },
   {
-    "id": "ona",
-    "name": "Ona (formerly Gitpod)",
-    "category": "dev-tools",
-    "description": "AI-driven automation for GitHub and GitLab that helps manage pull requests and backlogs, plus pre-configured cloud development environments for contributors.",
-    "maturity": ["sandbox", "incubating", "graduated"],
-    "request": "service-desk",
-    "url": "https://ona.com/open-source"
-  },
-  {
     "id": "ci-support",
     "name": "CI/CD support",
     "category": "ci-infra",
@@ -82,7 +73,7 @@
     "id": "aws-credits",
     "name": "AWS credits",
     "category": "ci-infra",
-    "description": "Cloud credits for hosting on Amazon Web Services.",
+    "description": "Cloud credits for hosting on Amazon Web Services. Requested through the Service Desk and granted case by case, so availability is not guaranteed.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://www.cncf.io/announcement/2019/11/19/cloud-native-computing-foundation-receives-200000-in-credits-from-amazon-web-services-aws/",
@@ -92,7 +83,7 @@
     "id": "gcp-credits",
     "name": "Google Cloud credits",
     "category": "ci-infra",
-    "description": "Cloud credits for hosting on Google Cloud.",
+    "description": "Cloud credits for hosting on Google Cloud. Requested through the Service Desk and granted case by case, so availability is not guaranteed.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://www.cncf.io/google-cloud-recommits-3m-to-kubernetes/",
@@ -102,7 +93,7 @@
     "id": "oracle-credits",
     "name": "Oracle Cloud (OCI) credits",
     "category": "ci-infra",
-    "description": "Cloud credits for hosting on Oracle Cloud Infrastructure.",
+    "description": "Cloud credits for hosting on Oracle Cloud Infrastructure, under an agreement with the Linux Foundation.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://www.cncf.io/blog/2024/02/02/oracle-oci-credits-are-now-available-to-cncf-projects-here-is-what-you-need-to-know/",
@@ -112,7 +103,7 @@
     "id": "akamai-credits",
     "name": "Akamai/Linode credits",
     "category": "ci-infra",
-    "description": "Cloud credits for hosting on Akamai/Linode.",
+    "description": "Cloud credits for hosting on Akamai/Linode, under an agreement with the Linux Foundation.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://www.cncf.io/blog/2025/11/05/akamai-builds-cloud-native-resilience-cloud-credits-to-power-cncf-projects/",
@@ -167,6 +158,24 @@
     "detailsUrl": "/resources/services/domains"
   },
   {
+    "id": "github-enterprise",
+    "name": "GitHub Enterprise",
+    "category": "ci-infra",
+    "description": "Use the CNCF's GitHub Enterprise account for a paid GitHub plan at no cost, including expanded hosted runner minutes.",
+    "maturity": ["sandbox", "incubating", "graduated"],
+    "request": "service-desk",
+    "detailsUrl": "/resources/services/source-control"
+  },
+  {
+    "id": "docker-hardened-images",
+    "name": "Docker Hardened Images",
+    "category": "ci-infra",
+    "description": "Hardened container base images, free for CNCF projects.",
+    "maturity": ["sandbox", "incubating", "graduated"],
+    "request": "vendor",
+    "detailsUrl": "/blog/2026/01/21/docker-hardened-images-for-cncf-projects"
+  },
+  {
     "id": "fossa",
     "name": "CNCF FOSSA",
     "category": "security",
@@ -213,15 +222,6 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://github.com/mindersec"
-  },
-  {
-    "id": "lift",
-    "name": "Sonatype Lift",
-    "category": "security",
-    "description": "Cloud native, collaborative code analysis platform built for developers.",
-    "maturity": ["sandbox", "incubating", "graduated"],
-    "request": "service-desk",
-    "url": "https://www.sonatype.com/products/sonatype-lift/"
   },
   {
     "id": "hackerone",
@@ -357,13 +357,13 @@
     "requestUrl": "https://www.holopin.io/opensource"
   },
   {
-    "id": "cncf-notes",
-    "name": "CNCF Notes (CodiMD)",
+    "id": "mailing-lists",
+    "name": "Mailing lists",
     "category": "community",
-    "description": "CNCF-hosted CodiMD instance: a multi-user Markdown editor that can commit directly to GitHub. Sign in with your LFX account.",
+    "description": "Mailing lists on lists.cncf.io, commonly used for maintainer and private security lists.",
     "maturity": ["sandbox", "incubating", "graduated"],
-    "request": "none",
-    "url": "https://notes.cncf.io/"
+    "request": "service-desk",
+    "detailsUrl": "/resources/services/communication-and-collaboration"
   },
   {
     "id": "program-management",
@@ -372,7 +372,7 @@
     "description": "CNCF staff assist with project governance creation and advice, and collaboration with LF Fellows and sister projects.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/cncf-support#program-management"
+    "detailsUrl": "/resources/services/project-support#program-management"
   },
   {
     "id": "office-hours",
@@ -383,7 +383,7 @@
     "request": "form-email",
     "url": "https://tockify.com/cncf.public.events/monthly?search=Monthly%20CNCF%20Project%20Office%20Hours",
     "requestUrl": "https://project-meetings.cncf.io/",
-    "detailsUrl": "/resources/services/cncf-support#program-management"
+    "detailsUrl": "/resources/services/project-support#program-management"
   },
   {
     "id": "devstats",
@@ -413,6 +413,26 @@
     "url": "https://clomonitor.io"
   },
   {
+    "id": "lfx-crowdfunding",
+    "name": "LFX Crowdfunding",
+    "category": "program",
+    "description": "Fundraising and fiscal hosting for projects through the Linux Foundation, with publicly visible donations and expenses.",
+    "maturity": ["sandbox", "incubating", "graduated"],
+    "request": "none",
+    "url": "https://crowdfunding.lfx.linuxfoundation.org/",
+    "detailsUrl": "/resources/services/funding-and-operations"
+  },
+  {
+    "id": "lfx-mentorship",
+    "name": "LFX Mentorship and Google Summer of Code",
+    "category": "program",
+    "description": "Three 12-week mentorship terms a year, plus participation in Google Summer of Code, to bring new contributors into your project.",
+    "maturity": ["sandbox", "incubating", "graduated"],
+    "request": "none",
+    "url": "https://mentorship.lfx.linuxfoundation.org/",
+    "detailsUrl": "/resources/services/mentorship"
+  },
+  {
     "id": "trademarks",
     "name": "Trademarks and project assets",
     "category": "legal",
@@ -420,7 +440,7 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://github.com/cncf/artwork",
-    "detailsUrl": "/resources/services/cncf-support#legal-services"
+    "detailsUrl": "/resources/services/governance-and-legal#legal-services"
   },
   {
     "id": "cla-dco",
@@ -429,7 +449,7 @@
     "description": "Contributor License Agreement (CLA) signature and validation and Developer Certificate of Origin (DCO) sign-off verification systems that integrate with GitHub.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/cncf-support#legal-services"
+    "detailsUrl": "/resources/services/governance-and-legal#legal-services"
   },
   {
     "id": "licensing-review",
@@ -438,7 +458,7 @@
     "description": "Assistance with open source licensing review and strategy, and support with threatened litigation against CNCF projects.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/cncf-support#legal-services"
+    "detailsUrl": "/resources/services/governance-and-legal#legal-services"
   },
   {
     "id": "license-exceptions",
@@ -449,7 +469,7 @@
     "request": "form-email",
     "url": "https://github.com/cncf/foundation/blob/main/policies-guidance/allowed-third-party-license-policy.md#process-for-applying-for-an-exception",
     "requestUrl": "https://github.com/cncf/foundation/issues/new?template=license-exception-request.yaml",
-    "detailsUrl": "/resources/services/cncf-support#legal-services"
+    "detailsUrl": "/resources/services/governance-and-legal#legal-services"
   },
   {
     "id": "license-exceptions-dashboard",
@@ -497,7 +517,7 @@
     "description": "Graphic design from the CNCF in-house design team, including new logos, website refreshes, and enhancements to an existing aesthetic.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/cncf-support#design-and-aesthetics"
+    "detailsUrl": "/resources/services/documentation-and-design#design"
   },
   {
     "id": "artwork",
@@ -727,7 +747,7 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://www.edx.org/course/introduction-to-kubernetes",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/community-and-training#training-and-certification"
   },
   {
     "id": "kcna",
@@ -737,7 +757,7 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://www.cncf.io/certification/kcna/",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/community-and-training#training-and-certification"
   },
   {
     "id": "cka",
@@ -747,7 +767,7 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://www.cncf.io/certification/cka/",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/community-and-training#training-and-certification"
   },
   {
     "id": "ckad",
@@ -757,7 +777,7 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://www.cncf.io/certification/ckad/",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/community-and-training#training-and-certification"
   },
   {
     "id": "prometheus-course",
@@ -767,7 +787,7 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://training.linuxfoundation.org/training/monitoring-systems-and-services-with-prometheus-lfs241/",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/community-and-training#training-and-certification"
   },
   {
     "id": "course-development",
@@ -777,6 +797,6 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://www.cncf.io/certification/training/",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/community-and-training#training-and-certification"
   }
 ]

@@ -172,3 +172,9 @@
 
 /cfp /events/cfp/ 301
 /cfp/ /events/cfp/ 301
+
+# ============================================================================
+# Resources refresh: pages merged into topic pages
+# ============================================================================
+/resources/services/cncf-support /resources/services/governance-and-legal/ 301
+/resources/services/cncf-support/ /resources/services/governance-and-legal/ 301

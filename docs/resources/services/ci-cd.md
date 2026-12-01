@@ -14,7 +14,25 @@ possible.
 | GitHub Actions on CNCF's GitHub Enterprise | Larger runners, and runners hosted across environments using [Actions Runner Controller](https://github.com/actions/actions-runner-controller)                                                       | [CNCF Service Desk](https://servicedesk.cncf.io)                              |
 | [Prow GitHub Actions][pga]                 | Prow-style chat-ops (`/lgtm`, `/approve`, `/retest`, `/ok-to-test`), reviewers from OWNERS files, automatic merging, and label sync, running as a GitHub Actions workflow. Maintained by CNCF staff. | Add the workflow to your repository. See [Get started](#prow-github-actions). |
 | [Prow][prow]                               | The Kubernetes-based CI system used by Kubernetes                                                                                                                                                    | [CNCF Service Desk](https://servicedesk.cncf.io)                              |
+| Docker Sponsored Open Source               | Removes Docker Hub rate limits and adds registry, security, and support services. Say that your project is CNCF-hosted when you apply; approval can take a few weeks.                                | [Apply to Docker](https://www.docker.com/community/open-source/application/)  |
 | Other CI platforms                         | Projects may use the platform that fits their needs                                                                                                                                                  | [CNCF Service Desk](https://servicedesk.cncf.io)                              |
+
+## Slow builds
+
+If your builds are slow and you need more GitHub Actions capacity, file a
+[Service Desk](https://servicedesk.cncf.io) ticket and the CNCF can expand your
+hosted runner minutes. Some projects have also expanded their build capacity
+with
+[self-hosted runners](https://docs.github.com/en/actions/hosting-your-own-runners/about-self-hosted-runners)
+on CNCF infrastructure.
+
+## Docker Hub rate limits
+
+The CNCF has an agreement with Docker so that
+[Docker Hub rate limits](https://www.docker.com/increase-rate-limits) can be
+eliminated for CNCF projects. If your project is affected, apply to the Docker
+Sponsored Open Source program. Docker also offers
+[Hardened Images free to CNCF projects](/blog/2026/01/21/docker-hardened-images-for-cncf-projects).
 
 ## Prow GitHub Actions
 
