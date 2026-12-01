@@ -28,10 +28,9 @@ CNCF projects are part of the wider
 
 The TODO Group is an open community of practitioners who aim to create and share
 knowledge and collaborate on practices and tools to run successful Open Source
-Program Offices (OSPOs). There is usually overlapping areas of interest within
-OSPOs and individual contributors. TODO has a
-[Get Started](https://todogroup.org/community/get-started/) page if you want to
-get more involved.
+Program Offices (OSPOs). OSPOs and individual contributors often share areas of
+interest. TODO has a [Get Started](https://todogroup.org/community/get-started/)
+page if you want to get more involved.
 
 Here is a collection of TODO resources that may be useful to individuals:
 
@@ -57,5 +56,5 @@ Here is a collection of TODO resources that may be useful to individuals:
 Complete list of TODO Group guides.
 
 [TODO Group Training Modules](https://todogroup.org/resources/training/) -
-Material for contributors in an Open Source Program Office(OSPO) context. May be
-useful for individual projects.
+Material for contributors in an Open Source Program Office (OSPO) context. May
+be useful for individual projects.

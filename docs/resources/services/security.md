@@ -9,7 +9,7 @@ description:
 **Provided by:** the CNCF, plus access to the [OpenSSF](https://openssf.org/)
 community through the Linux Foundation.
 
-## Audits and testing
+## Audits and testing {#security-audits}
 
 - **Security audits** by independent third parties. File a ticket with the
   [Service Desk](https://servicedesk.cncf.io) to request one.
@@ -18,15 +18,15 @@ community through the Linux Foundation.
 - **Distributed systems safety research** through independent parties such as
   [Jepsen](https://jepsen.io/).
 
-See [Fuzzing](#fuzzing) for details and examples.
+See [Fuzzing](#code-analysis-and-fuzzing) for details and examples.
 
-## Fuzzing
+## Fuzzing {#code-analysis-and-fuzzing}
 
 Fuzzing is a technique for dynamically testing applications to find reliability
-and security bugs. Several CNCF projects use fuzz testing to analyse their code
-such as
+and security bugs. Several CNCF projects use fuzz testing to analyze their code,
+including
 [Envoy](https://github.com/envoyproxy/envoy/blob/main/docs/security/audit_fuzzer_adalogics_2021.pdf),
-[Fluent-bit](https://github.com/fluent/fluent-bit/blob/master/doc-reports/cncf-fuzzing-audit.pdf),
+[Fluent Bit](https://github.com/fluent/fluent-bit/blob/master/doc-reports/cncf-fuzzing-audit.pdf),
 [Vitess](https://github.com/vitessio/vitess/blob/main/doc/VIT-02-report-fuzzing-audit.pdf),
 [Linkerd2-proxy](https://github.com/linkerd/linkerd2-proxy/blob/main/docs/reports/linkerd2-proxy-fuzzing-report.pdf),
 [Prometheus](https://github.com/prometheus/prometheus/tree/main/promql),
@@ -35,13 +35,13 @@ and more. The integration of fuzzing is often combined with
 [OSS-Fuzz](https://github.com/google/oss-fuzz) (all of the just-mentioned
 projects are integrated into OSS-Fuzz), which is a free online service that will
 run your fuzzer continuously. We highly recommend integrating fuzzing into your
-project, but the benefits of fuzzing varies from project to project.
+project, but the benefits of fuzzing vary from project to project.
 
 Fuzzing works best with projects that have high code complexity, e.g. parsers,
 decoders, etc. but can be used in many other projects. You can fuzz projects in
-many languages, including C/C++, Go, Rust, Python and Typescript (not yet
-supported by OSS-Fuzz), and the type of bug you will find depends on which
-language your project is written in.
+many languages, including C/C++, Go, Rust, Python, and TypeScript. OSS-Fuzz
+supports
+[TypeScript projects compiled to JavaScript](https://github.com/google/oss-fuzz/blob/master/docs/getting-started/new-project-guide/javascript_lang.md).
 
 To give an understanding of the success fuzzing has achieved in various
 projects:
@@ -52,7 +52,7 @@ projects:
   bugs as well as
   [115](https://bugs.chromium.org/p/oss-fuzz/issues/list?q=proj%3Denvoy%20Type%3DBug-Security&can=1)
   security relevant bugs
-- Fluent-bit has been fuzzed for slightly more than a year, and OSS-Fuzz has
+- Fluent Bit has been fuzzed for slightly more than a year, and OSS-Fuzz has
   reported more than
   [200](https://bugs.chromium.org/p/oss-fuzz/issues/list?q=proj%3Dfluent-bit%20Type%3DBug&can=1)
   reliability issues and more than
@@ -70,14 +70,14 @@ finding a bug in the code of Cloud Custodian where fuzzing could be applied,
 but, in comparison to the other projects mentioned above Cloud Custodian is not
 integrated into OSS-Fuzz.
 
-The following list indicates some common software properties that means your
-code is likely to benefit from fuzzing
+The following properties indicate that your code is likely to benefit from
+fuzzing:
 
 - High code complexity
 - Deep code paths
 - Accepts untrusted input
-- If a reliability or reliability issue occur then it can have significant
-  consequences for systems
+- A reliability or security issue could have significant consequences for
+  systems
 - Is used as a library by other applications
 - Projects in memory unsafe languages should have a high priority for being
   fuzzed (but fuzzing is not exclusive to memory unsafe languages)
@@ -119,8 +119,8 @@ other CNCF projects for examples:
 Google has also put together a set of templates that may be useful:
 [Google OSS Vulnerability Guide](https://github.com/google/oss-vulnerability-guide).
 
-Security contacts for projects that use `.project` are published on the CNCF
-security contacts page.
+Security contacts for projects that use `.project` are published on the
+[CNCF security contacts page](/security).
 
 ## EU Cyber Resilience Act
 

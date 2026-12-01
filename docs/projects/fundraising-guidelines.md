@@ -1,6 +1,7 @@
 ---
 title: Project Fundraising Guidelines
-description: Baseline guidance for CNCF project fundraising and sponsorship activities
+description:
+  Baseline guidance for CNCF project fundraising and sponsorship activities
 sidebar_position: 10
 ---
 
@@ -20,7 +21,7 @@ fundraising efforts, including:
 - Security audits and code analysis support.
 - Three LFX Mentorship terms per year (Spring, Summer, Fall).
 
-See [Code Analysis & Audits](/resources/services/security#fuzzing) and the
+See [Audits and testing](/resources/services/security#security-audits) and the
 [Contributor FAQ](/contributors/faq/) for current mentoring cadence details.
 
 :::
@@ -32,13 +33,13 @@ Maintainers that would like to raise funds for their projects should use
 
 :::note All funding should be managed through LFX Crowdfunding
 
-If funding has been raised elsewhere (such as through a grant or donation from an organization) it should be directed to LFX Crowdfunding to manage.
+If funding has been raised elsewhere (such as through a grant or donation from
+an organization) it should be directed to LFX Crowdfunding to manage.
 
 :::
 
-Maintainers
-should jointly decide how the money raised by their initiatives is spent and
-record those decisions in public project channels.
+Maintainers should jointly decide how the money raised by their initiatives is
+spent and record those decisions in public project channels.
 
 ### 1. Choose the right fund type
 
@@ -55,7 +56,8 @@ Before creating an initiative, document:
 
 - The specific outcome you are funding.
 - A target amount and success criteria.
-- How funds will be allocated (for example: infrastructure, travel, and event costs).
+- How funds will be allocated (for example: infrastructure, travel, and event
+  costs).
 - Who will approve spending and who will publish updates.
 
 ### 3. Keep sponsor communications neutral and transparent
@@ -79,15 +81,16 @@ updates should match that level of transparency.
 ### 5. Confirm legal and finance expectations
 
 According to Linux Foundation guidance, LFX Crowdfunding operates through the LF
-501(c)(6) structure and provides fiscal hosting. Also note the LF statement
-that contributions are not deductible as charitable contributions for U.S.
-federal income tax purposes.
+501(c)(6) structure and provides fiscal hosting. Also note the LF statement that
+contributions are not deductible as charitable contributions for U.S. federal
+income tax purposes.
 
 Always link prospective sponsors to official LF policy and platform terms.
 
 ## Suggested Launch Checklist
 
-- Confirm project maintainer agreement on campaign scope and spending priorities.
+- Confirm project maintainer agreement on campaign scope and spending
+  priorities.
 - Create initiative page with clear goals and sponsor tiers.
 - Prepare announcement copy for project channels.
 - Identify who will post periodic updates.

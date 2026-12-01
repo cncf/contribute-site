@@ -76,7 +76,6 @@
     "description": "Cloud credits for hosting on Amazon Web Services. Requested through the Service Desk and granted case by case, so availability is not guaranteed.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "url": "https://www.cncf.io/announcement/2019/11/19/cloud-native-computing-foundation-receives-200000-in-credits-from-amazon-web-services-aws/",
     "detailsUrl": "/resources/services/infrastructure/cloud-infrastructure"
   },
   {
@@ -86,7 +85,6 @@
     "description": "Cloud credits for hosting on Google Cloud. Requested through the Service Desk and granted case by case, so availability is not guaranteed.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "url": "https://www.cncf.io/google-cloud-recommits-3m-to-kubernetes/",
     "detailsUrl": "/resources/services/infrastructure/cloud-infrastructure"
   },
   {
@@ -113,11 +111,11 @@
     "id": "docker",
     "name": "Docker Sponsored Open Source",
     "category": "infrastructure",
-    "description": "Direct access to Docker's Sponsored Open Source (DSOS) program, including upgraded Docker Hub registry, Docker Hardened Images, security, and support services.",
+    "description": "Docker's Sponsored Open Source (DSOS) program provides unlimited Docker Hub image pulls, security tools, and support.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://www.cncf.io/announcements/2025/09/18/cncf-expands-infrastructure-support-for-project-maintainers-through-partnership-with-docker/",
-    "detailsUrl": "https://www.docker.com/blog/docker-hardened-images-for-every-developer/"
+    "detailsUrl": "/blog/2026/01/15/docker-sponsored-open-source-program"
   },
   {
     "id": "netlify",
@@ -170,9 +168,10 @@
     "id": "docker-hardened-images",
     "name": "Docker Hardened Images",
     "category": "infrastructure",
-    "description": "Hardened container base images, free for CNCF projects.",
+    "description": "Hardened container base images, free for all developers.",
     "maturity": ["sandbox", "incubating", "graduated"],
-    "request": "vendor",
+    "request": "none",
+    "url": "https://docs.docker.com/dhi/",
     "detailsUrl": "/blog/2026/01/21/docker-hardened-images-for-cncf-projects"
   },
   {
@@ -210,8 +209,9 @@
     "category": "security",
     "description": "Visibility into versions, licenses, and security risks for direct and transitive dependencies.",
     "maturity": ["sandbox", "incubating", "graduated"],
-    "request": "service-desk",
+    "request": "vendor",
     "url": "https://docs.kusari.cloud/docs/Inspector/",
+    "requestUrl": "https://us.kusari.cloud/signup",
     "detailsUrl": "/blog/2025/12/17/cloud-native-project-monthly-december-2025"
   },
   {
@@ -239,7 +239,7 @@
     "description": "Security audits from independent third parties (for example, the Kubernetes security audit).",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/security#audits-and-testing"
+    "detailsUrl": "/resources/services/security#security-audits"
   },
   {
     "id": "safety-research",
@@ -249,7 +249,7 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://jepsen.io/",
-    "detailsUrl": "/resources/services/security#audits-and-testing"
+    "detailsUrl": "/resources/services/security#security-audits"
   },
   {
     "id": "fuzzing",
@@ -259,7 +259,7 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://github.com/google/oss-fuzz",
-    "detailsUrl": "/resources/services/security#fuzzing"
+    "detailsUrl": "/resources/services/security#code-analysis-and-fuzzing"
   },
   {
     "id": "1password",
@@ -424,13 +424,25 @@
   },
   {
     "id": "lfx-mentorship",
-    "name": "LFX Mentorship and Google Summer of Code",
+    "name": "LFX Mentorship",
     "category": "growth",
-    "description": "Three 12-week mentorship terms a year, plus participation in Google Summer of Code, to bring new contributors into your project.",
+    "description": "Propose a mentorship for the spring, summer, or fall term.",
     "maturity": ["sandbox", "incubating", "graduated"],
-    "request": "none",
+    "request": "form-email",
     "url": "https://mentorship.lfx.linuxfoundation.org/",
-    "detailsUrl": "/resources/services/growth/mentorship"
+    "requestUrl": "https://github.com/cncf/mentoring/issues/new?template=lfx-program-proposal.yml",
+    "detailsUrl": "/resources/services/growth/mentorship#lfx-mentorship"
+  },
+  {
+    "id": "google-summer-of-code",
+    "name": "Google Summer of Code (GSoC)",
+    "category": "growth",
+    "description": "Submit a project idea for the current CNCF Google Summer of Code cycle.",
+    "maturity": ["sandbox", "incubating", "graduated"],
+    "request": "form-email",
+    "requestUrl": "https://github.com/cncf/mentoring/tree/main/programs/summerofcode",
+    "url": "https://summerofcode.withgoogle.com/",
+    "detailsUrl": "/resources/services/growth/mentorship#google-summer-of-code"
   },
   {
     "id": "trademarks",
@@ -593,7 +605,7 @@
     "description": "Media and analyst coverage, briefings, publication and podcast placement, thought leadership reports, and social media channel management.",
     "maturity": ["incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/growth/marketing#communications"
+    "detailsUrl": "/resources/services/growth/marketing#marketing-communications"
   },
   {
     "id": "surveys",
@@ -613,7 +625,7 @@
     "maturity": ["graduated"],
     "request": "none",
     "url": "https://www.cncf.io/projects/",
-    "detailsUrl": "/resources/services/growth/marketing#graduated"
+    "detailsUrl": "/resources/services/growth/marketing#graduation"
   },
   {
     "id": "incubation-announcement",
@@ -642,7 +654,7 @@
     "description": "Project webinars (up to two per year), cncf.io release blog post, media pitch, and announcement-day social post. Graduated projects: major and minor releases. Incubating projects: major releases.",
     "maturity": ["incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/growth/marketing#launches-and-new-releases"
+    "detailsUrl": "/resources/services/growth/marketing#project-launches-and-new-release-support"
   },
   {
     "id": "co-located-events",

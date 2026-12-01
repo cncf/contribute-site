@@ -148,8 +148,8 @@
 /resources/project-services/ /resources/services/ 301
 /resources/project-services/audits /resources/services/audits/ 301
 /resources/project-services/audits/ /resources/services/audits/ 301
-/resources/project-services/cncf-support /resources/services/cncf-support/ 301
-/resources/project-services/cncf-support/ /resources/services/cncf-support/ 301
+/resources/project-services/cncf-support /resources/support/ 301
+/resources/project-services/cncf-support/ /resources/support/ 301
 /resources/project-services/hosted-tools /resources/services/ 301
 /resources/project-services/hosted-tools/ /resources/services/ 301
 /resources/services/hosted-tools /resources/services/ 301
@@ -176,8 +176,8 @@
 # ============================================================================
 # Resources refresh: pages merged into topic pages
 # ============================================================================
-/resources/services/cncf-support /resources/services/governance/governance-and-legal/ 301
-/resources/services/cncf-support/ /resources/services/governance/governance-and-legal/ 301
+/resources/services/cncf-support /resources/support/ 301
+/resources/services/cncf-support/ /resources/support/ 301
 /resources/services/audits /resources/services/security/ 301
 /resources/services/audits/ /resources/services/security/ 301
 /resources/services/technical-writing /resources/services/growth/documentation-and-design/ 301
@@ -201,3 +201,4 @@
 /resources/services/mentorship /resources/services/growth/mentorship/ 301
 /resources/services/project-support /resources/support/ 301
 /resources/todogroup_resources /resources/services/lf-ecosystem/ 301
+/resources/todogroup_resources/ /resources/services/lf-ecosystem/ 301

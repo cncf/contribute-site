@@ -29,7 +29,9 @@ community is defined in the
 
 ### I changed my email and lost my Service Desk access
 
-Email [info@cncf.io](mailto:info@cncf.io) and one will be created for you.
+Follow the [change email instructions](/maintainers/lifecycle/change-email). A
+replacement Service Desk account doesn't automatically retain access to tickets
+associated with the previous address.
 
 ### I am not happy with the level of service from CNCF staff
 
@@ -53,11 +55,28 @@ experience in program management for open source projects. Staff can help with:
 - [Monthly public office hours](https://tockify.com/cncf.public.events/monthly?search=Monthly%20CNCF%20Project%20Office%20Hours)
   with CNCF staff, or
   [private meetings on request](https://project-meetings.cncf.io/)
-- Facilitating community meetings
 
 Services support projects but don't replace project developers, and are never in
 the critical path of a release. Services are shaped by regular
 [maintainer surveys](https://github.com/cncf/surveys/tree/main/maintainer).
+
+## Design and aesthetics
+
+The CNCF offers design, website, and creative support for projects. See
+[Documentation, Websites, and Design](/resources/services/growth/documentation-and-design#design)
+for details and how to request help.
+
+## Legal services
+
+See
+[Governance and Legal](/resources/services/governance/governance-and-legal#legal-services)
+for help with trademarks, licensing, or license exceptions.
+
+## Certification and training services
+
+The CNCF and Linux Foundation provide training and certification programs. See
+[Community Programs and Training](/resources/services/growth/community-and-training#training-and-certification)
+for available courses and certifications.
 
 ## Project health and analytics
 

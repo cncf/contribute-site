@@ -31,16 +31,11 @@ enough to do it manually, and others use automated tools:
 
 ## Maintainer records
 
-All CNCF maintainers are listed at
-[maintainers.cncf.io](https://maintainers.cncf.io/). If you maintain a CNCF
-project and need to add yourself, open a pull request and complete the steps in
-the
-[template](https://github.com/cncf/foundation/blob/main/.github/pull_request_template.md).
-
-If your project has adopted
-[`.project`](/blog/2026/04/22/introducing-dot-project-for-maintainers) for
-self-serve maintainer roster management, the CNCF updates the list on your
-behalf.
+If your project uses `.project`, update `maintainers.yaml` in the project's
+`.project` repository. CNCF automation updates the public roster after the pull
+request merges; don't edit the generated list. See
+[Update CNCF Maintainer Records](/maintainers/lifecycle/maintainer-records) for
+the steps, including the process for projects still using the legacy list.
 
 ## Project health checks
 

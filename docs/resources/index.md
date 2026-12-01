@@ -20,8 +20,8 @@ welcome to use their own tools too.
   support. You should receive a response within 48 hours.
 - **[maintainers.cncf.io](https://maintainers.cncf.io/):** the list of all CNCF
   maintainers. See
-  [Source control](/resources/services/infrastructure/source-control) to add
-  yourself.
+  [Update CNCF Maintainer Records](/maintainers/lifecycle/maintainer-records) to
+  update your project's roster.
 - **[Service catalog](/resources/services):** search every service by keyword,
   category, maturity level, or how to request it.
 

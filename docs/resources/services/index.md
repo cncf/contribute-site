@@ -23,7 +23,7 @@ below to find a service and learn how to request it.
   Linux Foundation. Credits from other providers, such as AWS or GCP, can be
   requested but are granted case by case.
 - This list isn't exhaustive. For anything else, ask staff through the [CNCF
-  ServiceDesk].
+  Service Desk].
 
 ## Service catalog
 
@@ -50,4 +50,4 @@ saved in the page URL, so you can share a filtered view.
 [graduated]: https://www.cncf.io/projects/
 [incubating]: https://www.cncf.io/projects/
 [sandbox]: https://www.cncf.io/sandbox-projects/
-[CNCF ServiceDesk]: https://servicedesk.cncf.io
+[CNCF Service Desk]: https://servicedesk.cncf.io

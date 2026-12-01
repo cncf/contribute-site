@@ -14,7 +14,7 @@ export const CATEGORIES = [
 export const REQUEST_METHODS = [
   { id: 'service-desk', label: 'Service Desk' },
   { id: 'vendor', label: 'Apply to vendor' },
-  { id: 'form-email', label: 'Form or email' },
+  { id: 'form-email', label: 'Form, proposal, or email' },
   { id: 'none', label: 'No request needed' },
 ];
 
