@@ -32,8 +32,8 @@ To align with our community's values of sustainability, we strongly recommend us
 
 This benefit is strictly for **official CNCF project maintainers**.
 
-* We check eligibility against the maintainer list in the `.project` repository of your project's GitHub organization. That's the same source we use for other maintainer benefits. Automation syncs it daily to the [CNCF maintainers list](https://github.com/cncf/foundation/blob/main/project-maintainers-.project.csv) in `cncf/foundation`. See [Introducing .project for maintainers](/blog/2026/04/22/introducing-dot-project-for-maintainers) for details.
-* Please make sure you're listed in your project's `.project` file before applying.
+* We check eligibility against the `maintainers.yaml` file in the `.project` repository of your project's GitHub organization. That's the same source we use for other maintainer benefits. Automation syncs it daily to the [CNCF maintainers list](https://github.com/cncf/foundation/blob/main/project-maintainers-.project.csv) in `cncf/foundation`. See [Introducing .project for maintainers](/blog/2026/04/22/introducing-dot-project-for-maintainers) for details.
+* Please make sure you're listed in `maintainers.yaml` in your project's `.project` repository before applying.
 
 ## How to Apply
 
