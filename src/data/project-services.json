@@ -2,7 +2,7 @@
   {
     "id": "github-copilot",
     "name": "GitHub Copilot",
-    "category": "dev-tools",
+    "category": "tools",
     "description": "Maintainers get access to Copilot Enterprise.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
@@ -12,17 +12,17 @@
   {
     "id": "claude-ultra",
     "name": "Claude Ultra",
-    "category": "dev-tools",
+    "category": "tools",
     "description": "Six months of Anthropic's Claude Ultra plan at no cost for maintainers listed in their project's .project repository.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan",
-    "detailsUrl": "/resources/services/claude-ultra-faq"
+    "detailsUrl": "/resources/services/tools/claude-ultra-faq"
   },
   {
     "id": "kapa-ai",
     "name": "Kapa.ai",
-    "category": "dev-tools",
+    "category": "tools",
     "description": "Handles community questions, reducing the volume of inbound support questions maintainers manage directly.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
@@ -32,7 +32,7 @@
   {
     "id": "dosu",
     "name": "Dosu",
-    "category": "dev-tools",
+    "category": "tools",
     "description": "AI teammate that lives in your GitHub repository, helping you respond to issues, triage bugs, and build better documentation. Early access program; mention CNCF when applying.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "vendor",
@@ -42,7 +42,7 @@
   {
     "id": "sourcegraph",
     "name": "Sourcegraph",
-    "category": "dev-tools",
+    "category": "tools",
     "description": "Complimentary AI and code search workspace licenses for eligible open source developers who actively maintain a CNCF project.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "vendor",
@@ -50,88 +50,77 @@
     "requestUrl": "https://sourcegraph.com/supporting-the-cncf"
   },
   {
-    "id": "ona",
-    "name": "Ona (formerly Gitpod)",
-    "category": "dev-tools",
-    "description": "AI-driven automation for GitHub and GitLab that helps manage pull requests and backlogs, plus pre-configured cloud development environments for contributors.",
-    "maturity": ["sandbox", "incubating", "graduated"],
-    "request": "service-desk",
-    "url": "https://ona.com/open-source"
-  },
-  {
     "id": "ci-support",
     "name": "CI/CD support",
-    "category": "ci-infra",
+    "category": "infrastructure",
     "description": "CNCF covers CI needs for hosted projects, which select their own platforms, including GitHub Actions and Prow. Projects in the CNCF GitHub Enterprise account gain access to larger runners and runners hosted across environments using the GitHub Actions Runner Controller.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://github.com/features/actions",
-    "detailsUrl": "/resources/services/ci-cd"
+    "detailsUrl": "/resources/services/infrastructure/ci-cd"
   },
   {
     "id": "prow-github-actions",
     "name": "Prow GitHub Actions",
-    "category": "ci-infra",
+    "category": "infrastructure",
     "description": "Prow-style chat-ops, OWNERS-based reviewers, automatic merging, and label sync as a GitHub Actions workflow. Maintained by CNCF staff.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://github.com/cncf/prow-github-actions",
-    "detailsUrl": "/resources/services/ci-cd#prow-github-actions"
+    "detailsUrl": "/resources/services/infrastructure/ci-cd#prow-github-actions"
   },
   {
     "id": "aws-credits",
     "name": "AWS credits",
-    "category": "ci-infra",
-    "description": "Cloud credits for hosting on Amazon Web Services.",
+    "category": "infrastructure",
+    "description": "Cloud credits for hosting on Amazon Web Services. Requested through the Service Desk and granted case by case, so availability is not guaranteed.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "url": "https://www.cncf.io/announcement/2019/11/19/cloud-native-computing-foundation-receives-200000-in-credits-from-amazon-web-services-aws/",
-    "detailsUrl": "/resources/services/cloud-infrastructure"
+    "detailsUrl": "/resources/services/infrastructure/cloud-infrastructure"
   },
   {
     "id": "gcp-credits",
     "name": "Google Cloud credits",
-    "category": "ci-infra",
-    "description": "Cloud credits for hosting on Google Cloud.",
+    "category": "infrastructure",
+    "description": "Cloud credits for hosting on Google Cloud. Requested through the Service Desk and granted case by case, so availability is not guaranteed.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "url": "https://www.cncf.io/google-cloud-recommits-3m-to-kubernetes/",
-    "detailsUrl": "/resources/services/cloud-infrastructure"
+    "detailsUrl": "/resources/services/infrastructure/cloud-infrastructure"
   },
   {
     "id": "oracle-credits",
     "name": "Oracle Cloud (OCI) credits",
-    "category": "ci-infra",
-    "description": "Cloud credits for hosting on Oracle Cloud Infrastructure.",
+    "category": "infrastructure",
+    "description": "Cloud credits for hosting on Oracle Cloud Infrastructure, under an agreement with the Linux Foundation.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://www.cncf.io/blog/2024/02/02/oracle-oci-credits-are-now-available-to-cncf-projects-here-is-what-you-need-to-know/",
-    "detailsUrl": "/resources/services/cloud-infrastructure"
+    "detailsUrl": "/resources/services/infrastructure/cloud-infrastructure"
   },
   {
     "id": "akamai-credits",
     "name": "Akamai/Linode credits",
-    "category": "ci-infra",
-    "description": "Cloud credits for hosting on Akamai/Linode.",
+    "category": "infrastructure",
+    "description": "Cloud credits for hosting on Akamai/Linode, under an agreement with the Linux Foundation.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://www.cncf.io/blog/2025/11/05/akamai-builds-cloud-native-resilience-cloud-credits-to-power-cncf-projects/",
-    "detailsUrl": "/resources/services/cloud-infrastructure"
+    "detailsUrl": "/resources/services/infrastructure/cloud-infrastructure"
   },
   {
     "id": "docker",
     "name": "Docker Sponsored Open Source",
-    "category": "ci-infra",
-    "description": "Direct access to Docker's Sponsored Open Source (DSOS) program, including upgraded Docker Hub registry, Docker Hardened Images, security, and support services.",
+    "category": "infrastructure",
+    "description": "Docker's Sponsored Open Source (DSOS) program provides unlimited Docker Hub image pulls, security tools, and support. Open a CNCF Service Desk ticket; CNCF staff handle the application with Docker.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://www.cncf.io/announcements/2025/09/18/cncf-expands-infrastructure-support-for-project-maintainers-through-partnership-with-docker/",
-    "detailsUrl": "https://www.docker.com/blog/docker-hardened-images-for-every-developer/"
+    "detailsUrl": "/blog/2026/01/15/docker-sponsored-open-source-program"
   },
   {
     "id": "netlify",
     "name": "Netlify",
-    "category": "ci-infra",
+    "category": "infrastructure",
     "description": "Website hosting, DNS management, and workflow automation for documentation and websites.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
@@ -140,7 +129,7 @@
   {
     "id": "fastly",
     "name": "Fastly",
-    "category": "ci-infra",
+    "category": "infrastructure",
     "description": "Fastly has committed to support CNCF and Linux Foundation projects. Apply for access directly with Fastly.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "vendor",
@@ -150,7 +139,7 @@
   {
     "id": "scarf",
     "name": "Scarf",
-    "category": "ci-infra",
+    "category": "support",
     "description": "Analytics for container and artifact distribution, package installation, and documentation traffic. No per-seat cost; CNCF projects get 100 runs and 25 company unlocks per month on top of standard credits. Data retention follows Scarf's standard terms (currently three months).",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
@@ -160,11 +149,30 @@
   {
     "id": "domains",
     "name": "Domain registration",
-    "category": "ci-infra",
+    "category": "governance",
     "description": "CNCF neutrally registers and manages domains on behalf of projects. gTLDs such as .org, .net, .com, and .dev are preferred; new .io and premium domains are not registered.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/domains"
+    "detailsUrl": "/resources/services/governance/governance-and-legal#domains"
+  },
+  {
+    "id": "github-enterprise",
+    "name": "GitHub Enterprise",
+    "category": "infrastructure",
+    "description": "Use the CNCF's GitHub Enterprise account for a paid GitHub plan at no cost, including expanded hosted runner minutes.",
+    "maturity": ["sandbox", "incubating", "graduated"],
+    "request": "service-desk",
+    "detailsUrl": "/resources/services/infrastructure/source-control"
+  },
+  {
+    "id": "docker-hardened-images",
+    "name": "Docker Hardened Images",
+    "category": "infrastructure",
+    "description": "Hardened container base images, free for all developers.",
+    "maturity": ["sandbox", "incubating", "graduated"],
+    "request": "none",
+    "url": "https://docs.docker.com/dhi/",
+    "detailsUrl": "/blog/2026/01/21/docker-hardened-images-for-cncf-projects"
   },
   {
     "id": "fossa",
@@ -201,8 +209,9 @@
     "category": "security",
     "description": "Visibility into versions, licenses, and security risks for direct and transitive dependencies.",
     "maturity": ["sandbox", "incubating", "graduated"],
-    "request": "service-desk",
-    "url": "https://docs.kusari.cloud/docs/Inspector/",
+    "request": "vendor",
+    "url": "https://docs.kusari.cloud/Inspector/",
+    "requestUrl": "https://us.kusari.cloud/signup",
     "detailsUrl": "/blog/2025/12/17/cloud-native-project-monthly-december-2025"
   },
   {
@@ -213,15 +222,6 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://github.com/mindersec"
-  },
-  {
-    "id": "lift",
-    "name": "Sonatype Lift",
-    "category": "security",
-    "description": "Cloud native, collaborative code analysis platform built for developers.",
-    "maturity": ["sandbox", "incubating", "graduated"],
-    "request": "service-desk",
-    "url": "https://www.sonatype.com/products/sonatype-lift/"
   },
   {
     "id": "hackerone",
@@ -239,7 +239,7 @@
     "description": "Security audits from independent third parties (for example, the Kubernetes security audit).",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/audits#security-audits"
+    "detailsUrl": "/resources/services/security#security-audits"
   },
   {
     "id": "safety-research",
@@ -249,7 +249,7 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://jepsen.io/",
-    "detailsUrl": "/resources/services/audits#security-audits"
+    "detailsUrl": "/resources/services/security#security-audits"
   },
   {
     "id": "fuzzing",
@@ -259,12 +259,12 @@
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://github.com/google/oss-fuzz",
-    "detailsUrl": "/resources/services/audits#code-analysis-and-fuzzing"
+    "detailsUrl": "/resources/services/security#code-analysis-and-fuzzing"
   },
   {
     "id": "1password",
     "name": "1Password",
-    "category": "security",
+    "category": "community",
     "description": "Free Teams accounts for open source projects to manage shared secrets. Apply directly through the 1Password for Open Source program.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "vendor",
@@ -274,7 +274,7 @@
   {
     "id": "keybase",
     "name": "Keybase",
-    "category": "security",
+    "category": "community",
     "description": "Manage access to shared secrets.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
@@ -311,7 +311,7 @@
   {
     "id": "gitvote",
     "name": "GitVote",
-    "category": "community",
+    "category": "infrastructure",
     "description": "GitHub application that allows voting in issues and pull requests.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
@@ -320,7 +320,7 @@
   {
     "id": "clowarden",
     "name": "CLOWarden",
-    "category": "community",
+    "category": "infrastructure",
     "description": "GitOps-based access control service that controls and audits access to GitHub repositories for individuals and teams.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
@@ -329,7 +329,7 @@
   {
     "id": "clotributor",
     "name": "CLOTributor",
-    "category": "community",
+    "category": "growth",
     "description": "Search engine for people looking for opportunities to become cloud native contributors.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
@@ -338,18 +338,18 @@
   {
     "id": "credly",
     "name": "Credly badges",
-    "category": "community",
+    "category": "growth",
     "description": "Custom digital badges to recognize contributors (Maintainer, Contributor, Chop Wood Carry Water, Documentarian). Up to four badges per year for each graduated project.",
     "maturity": ["graduated"],
     "request": "form-email",
     "url": "https://www.credly.com/",
     "requestUrl": "https://form.asana.com/?k=Ufi_ZE31X3EAKMTiplIEcA&d=9283783873717",
-    "detailsUrl": "/resources/services/credly"
+    "detailsUrl": "/resources/services/growth/community-and-training#credly-badges"
   },
   {
     "id": "holopin",
     "name": "Holopin",
-    "category": "community",
+    "category": "growth",
     "description": "Lightweight digital badges that maintainers can use to recognize contributors. Not CNCF managed; apply directly to Holopin's open source program.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "vendor",
@@ -357,38 +357,38 @@
     "requestUrl": "https://www.holopin.io/opensource"
   },
   {
-    "id": "cncf-notes",
-    "name": "CNCF Notes (CodiMD)",
+    "id": "mailing-lists",
+    "name": "Mailing lists",
     "category": "community",
-    "description": "CNCF-hosted CodiMD instance: a multi-user Markdown editor that can commit directly to GitHub. Sign in with your LFX account.",
+    "description": "Mailing lists on lists.cncf.io, commonly used for maintainer and private security lists.",
     "maturity": ["sandbox", "incubating", "graduated"],
-    "request": "none",
-    "url": "https://notes.cncf.io/"
+    "request": "service-desk",
+    "detailsUrl": "/resources/services/tools/communication-and-collaboration"
   },
   {
     "id": "program-management",
     "name": "Program management and governance",
-    "category": "program",
+    "category": "support",
     "description": "CNCF staff assist with project governance creation and advice, and collaboration with LF Fellows and sister projects.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/cncf-support#program-management"
+    "detailsUrl": "/resources/support#program-management"
   },
   {
     "id": "office-hours",
     "name": "Project office hours",
-    "category": "program",
+    "category": "support",
     "description": "Monthly public office hours with CNCF staff, or private meetings on request.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "form-email",
     "url": "https://tockify.com/cncf.public.events/monthly?search=Monthly%20CNCF%20Project%20Office%20Hours",
     "requestUrl": "https://project-meetings.cncf.io/",
-    "detailsUrl": "/resources/services/cncf-support#program-management"
+    "detailsUrl": "/resources/support#program-management"
   },
   {
     "id": "devstats",
     "name": "DevStats",
-    "category": "program",
+    "category": "support",
     "description": "Project activity tracking and contribution reporting.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
@@ -397,7 +397,7 @@
   {
     "id": "lfx-insights",
     "name": "LFX Insights",
-    "category": "program",
+    "category": "support",
     "description": "Project activity tracking and contribution reporting.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
@@ -406,55 +406,87 @@
   {
     "id": "clomonitor",
     "name": "CLOMonitor",
-    "category": "program",
+    "category": "support",
     "description": "Scans repositories daily for adherence to best practices, helping assess the health of open source projects.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://clomonitor.io"
   },
   {
+    "id": "lfx-crowdfunding",
+    "name": "LFX Crowdfunding",
+    "category": "governance",
+    "description": "Fundraising and fiscal hosting for projects through the Linux Foundation, with publicly visible donations and expenses.",
+    "maturity": ["sandbox", "incubating", "graduated"],
+    "request": "none",
+    "url": "https://crowdfunding.lfx.linuxfoundation.org/",
+    "detailsUrl": "/resources/services/governance/funding-and-operations"
+  },
+  {
+    "id": "lfx-mentorship",
+    "name": "LFX Mentorship",
+    "category": "growth",
+    "description": "Propose a mentorship for the spring, summer, or fall term.",
+    "maturity": ["sandbox", "incubating", "graduated"],
+    "request": "form-email",
+    "url": "https://mentorship.lfx.linuxfoundation.org/",
+    "requestUrl": "https://github.com/cncf/mentoring/issues/new?template=lfx-program-proposal.yml",
+    "detailsUrl": "/resources/services/growth/mentorship#lfx-mentorship"
+  },
+  {
+    "id": "google-summer-of-code",
+    "name": "Google Summer of Code (GSoC)",
+    "category": "growth",
+    "description": "Submit a project idea for the current CNCF Google Summer of Code cycle.",
+    "maturity": ["sandbox", "incubating", "graduated"],
+    "request": "form-email",
+    "requestUrl": "https://github.com/cncf/mentoring/tree/main/programs/summerofcode",
+    "url": "https://summerofcode.withgoogle.com/",
+    "detailsUrl": "/resources/services/growth/mentorship#google-summer-of-code"
+  },
+  {
     "id": "trademarks",
     "name": "Trademarks and project assets",
-    "category": "legal",
+    "category": "governance",
     "description": "Neutral home for project assets and trademarks, trademark registration across geographies, and defense against third-party challenges and misuse.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://github.com/cncf/artwork",
-    "detailsUrl": "/resources/services/cncf-support#legal-services"
+    "detailsUrl": "/resources/services/governance/governance-and-legal#legal-services"
   },
   {
     "id": "cla-dco",
     "name": "CLA and DCO verification",
-    "category": "legal",
+    "category": "governance",
     "description": "Contributor License Agreement (CLA) signature and validation and Developer Certificate of Origin (DCO) sign-off verification systems that integrate with GitHub.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/cncf-support#legal-services"
+    "detailsUrl": "/resources/services/governance/governance-and-legal#legal-services"
   },
   {
     "id": "licensing-review",
     "name": "Licensing review and litigation support",
-    "category": "legal",
+    "category": "governance",
     "description": "Assistance with open source licensing review and strategy, and support with threatened litigation against CNCF projects.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/cncf-support#legal-services"
+    "detailsUrl": "/resources/services/governance/governance-and-legal#legal-services"
   },
   {
     "id": "license-exceptions",
     "name": "License exception requests",
-    "category": "legal",
+    "category": "governance",
     "description": "CNCF manages the license exception request process and coordinates Legal Committee and Governing Board reviews.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "form-email",
     "url": "https://github.com/cncf/foundation/blob/main/policies-guidance/allowed-third-party-license-policy.md#process-for-applying-for-an-exception",
     "requestUrl": "https://github.com/cncf/foundation/issues/new?template=license-exception-request.yaml",
-    "detailsUrl": "/resources/services/cncf-support#legal-services"
+    "detailsUrl": "/resources/services/governance/governance-and-legal#legal-services"
   },
   {
     "id": "license-exceptions-dashboard",
     "name": "License Exceptions Dashboard",
-    "category": "legal",
+    "category": "governance",
     "description": "List of software components that have been granted license exceptions.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
@@ -463,46 +495,46 @@
   {
     "id": "docs-analysis",
     "name": "Documentation analysis",
-    "category": "docs-design",
+    "category": "growth",
     "description": "Analysis to help projects understand where to improve their documentation. CNCF recommends requesting a docs assessment before other documentation services.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://github.com/cncf/techdocs/tree/main/analyses",
-    "detailsUrl": "/resources/services/technical-writing"
+    "detailsUrl": "/resources/services/growth/documentation-and-design#documentation"
   },
   {
     "id": "tech-writers",
     "name": "Technical writers and contractors",
-    "category": "docs-design",
+    "category": "growth",
     "description": "Technical writers and contractors for specific projects.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://github.com/cncf/techdocs/blob/main/docs/services.md",
-    "detailsUrl": "/resources/services/technical-writing"
+    "detailsUrl": "/resources/services/growth/documentation-and-design#documentation"
   },
   {
     "id": "techdocs-office-hours",
     "name": "Tech docs office hours",
-    "category": "docs-design",
+    "category": "growth",
     "description": "Monthly Q&A sessions with the CNCF technical writers.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://github.com/cncf/techdocs#techdocs-qa",
-    "detailsUrl": "/resources/services/technical-writing#office-hours"
+    "detailsUrl": "/resources/services/growth/documentation-and-design#documentation"
   },
   {
     "id": "design",
     "name": "Design and logos",
-    "category": "docs-design",
+    "category": "growth",
     "description": "Graphic design from the CNCF in-house design team, including new logos, website refreshes, and enhancements to an existing aesthetic.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/cncf-support#design-and-aesthetics"
+    "detailsUrl": "/resources/services/growth/documentation-and-design#design"
   },
   {
     "id": "artwork",
     "name": "CNCF artwork repository",
-    "category": "docs-design",
+    "category": "growth",
     "description": "Project logos and color schemes.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
@@ -511,272 +543,272 @@
   {
     "id": "online-programs",
     "name": "CNCF Online Programs",
-    "category": "marketing",
+    "category": "growth",
     "description": "Webinars, videos, and livestreams to communicate release details or project updates.",
     "maturity": ["incubating", "graduated"],
     "request": "service-desk",
     "url": "https://github.com/cncf/foundation/blob/main/policies-guidance/online-programs-guidelines.md",
-    "detailsUrl": "/resources/services/marketing"
+    "detailsUrl": "/resources/services/growth/marketing"
   },
   {
     "id": "blog",
     "name": "CNCF and Kubernetes blogs",
-    "category": "marketing",
+    "category": "growth",
     "description": "Submit technical content, how-tos, deployment stories, and use cases to the CNCF blog and the Kubernetes.io blog.",
     "maturity": ["incubating", "graduated"],
     "request": "service-desk",
     "url": "https://github.com/cncf/foundation/blob/main/policies-guidance/blog-guidelines.md",
-    "detailsUrl": "/resources/services/marketing"
+    "detailsUrl": "/resources/services/growth/marketing"
   },
   {
     "id": "editorial",
     "name": "Editorial support",
-    "category": "marketing",
+    "category": "growth",
     "description": "CNCF manages the blog editorial calendar and provides writing, editing, and funding for freelancers to develop content.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/marketing"
+    "detailsUrl": "/resources/services/growth/marketing"
   },
   {
     "id": "case-studies",
     "name": "Case studies",
-    "category": "marketing",
+    "category": "growth",
     "description": "End user case studies featuring use cases and the impact of CNCF projects on end users' businesses.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://github.com/cncf/foundation/blob/main/policies-guidance/case-study-guidelines.md",
-    "detailsUrl": "/resources/services/marketing"
+    "detailsUrl": "/resources/services/growth/marketing"
   },
   {
     "id": "media-velocity",
     "name": "Media velocity reports",
-    "category": "marketing",
+    "category": "growth",
     "description": "Monthly press mentions and share-of-voice data for all projects, including social media mentions and key messaging.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
-    "detailsUrl": "/resources/services/marketing"
+    "detailsUrl": "/resources/services/growth/marketing"
   },
   {
     "id": "phippy",
     "name": "Fashion a Phippy",
-    "category": "marketing",
+    "category": "growth",
     "description": "Graduated projects can donate a character to the Phippy and Friends program.",
     "maturity": ["graduated"],
     "request": "service-desk",
     "url": "https://github.com/cncf/foundation/blob/main/policies-guidance/phippy-guidelines.md",
-    "detailsUrl": "/resources/services/marketing"
+    "detailsUrl": "/resources/services/growth/marketing"
   },
   {
     "id": "marketing-comms",
     "name": "Media, analyst, and social outreach",
-    "category": "marketing",
+    "category": "growth",
     "description": "Media and analyst coverage, briefings, publication and podcast placement, thought leadership reports, and social media channel management.",
     "maturity": ["incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/marketing#marketing-communications"
+    "detailsUrl": "/resources/services/growth/marketing#marketing-communications"
   },
   {
     "id": "surveys",
     "name": "Surveys",
-    "category": "marketing",
+    "category": "growth",
     "description": "Help creating surveys to learn about adoption or other interests, including the annual Cloud Native Community Surveys.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://github.com/cncf/surveys",
-    "detailsUrl": "/resources/services/marketing#surveys"
+    "detailsUrl": "/resources/services/growth/marketing#surveys"
   },
   {
     "id": "graduation-announcement",
     "name": "Graduation announcement",
-    "category": "marketing",
+    "category": "growth",
     "description": "Press release, KubeCon + CloudNativeCon presentation slot, embargoed media pitch with CNCF PR-staffed interviews, and announcement-day social post.",
     "maturity": ["graduated"],
     "request": "none",
     "url": "https://www.cncf.io/projects/",
-    "detailsUrl": "/resources/services/marketing#graduation"
+    "detailsUrl": "/resources/services/growth/marketing#graduation"
   },
   {
     "id": "incubation-announcement",
     "name": "Incubation announcement",
-    "category": "marketing",
+    "category": "growth",
     "description": "cncf.io blog post written with the project team, embargoed media pitch, and announcement-day social post.",
     "maturity": ["incubating"],
     "request": "none",
     "url": "https://www.cncf.io/projects/",
-    "detailsUrl": "/resources/services/marketing#incubating"
+    "detailsUrl": "/resources/services/growth/marketing#incubating"
   },
   {
     "id": "sandbox-announcement",
     "name": "Sandbox announcement",
-    "category": "marketing",
+    "category": "growth",
     "description": "Announcement to the TOC mailing list on the day of acceptance, and introductions if media contact CNCF.",
     "maturity": ["sandbox"],
     "request": "none",
     "url": "https://www.cncf.io/sandbox-projects/",
-    "detailsUrl": "/resources/services/marketing#sandbox"
+    "detailsUrl": "/resources/services/growth/marketing#sandbox"
   },
   {
     "id": "release-support",
     "name": "Release support",
-    "category": "marketing",
+    "category": "growth",
     "description": "Project webinars (up to two per year), cncf.io release blog post, media pitch, and announcement-day social post. Graduated projects: major and minor releases. Incubating projects: major releases.",
     "maturity": ["incubating", "graduated"],
     "request": "service-desk",
-    "detailsUrl": "/resources/services/marketing#project-launches-and-new-release-support"
+    "detailsUrl": "/resources/services/growth/marketing#project-launches-and-new-release-support"
   },
   {
     "id": "co-located-events",
     "name": "CNCF-hosted co-located events",
-    "category": "events",
+    "category": "growth",
     "description": "Event planning and logistics, integrated marketing, sponsorship, and media introductions for CNCF-hosted co-located events at KubeCon + CloudNativeCon and Open Source Summit. Also open to TAGs.",
     "maturity": ["incubating", "graduated"],
     "request": "form-email",
-    "detailsUrl": "/resources/services/outreach-events#2027-event-proposals"
+    "detailsUrl": "/resources/services/growth/events#2027-event-proposals"
   },
   {
     "id": "virtual-events",
     "name": "Virtual events",
-    "category": "events",
+    "category": "growth",
     "description": "Virtual-only events, open to all projects, TAGs, and SIGs.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "form-email",
     "url": "https://events.linuxfoundation.org/",
     "requestUrl": "mailto:ProjectsAtKubeCon@linuxfoundation.org",
-    "detailsUrl": "/resources/services/outreach-events#2027-event-proposals"
+    "detailsUrl": "/resources/services/growth/events#2027-event-proposals"
   },
   {
     "id": "project-pavilion",
     "name": "Project Pavilion kiosk",
-    "category": "events",
+    "category": "growth",
     "description": "In-person kiosk in the Project Pavilion at KubeCon + CloudNativeCon.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "form-email",
     "url": "/events/project-pavilion",
     "requestUrl": "mailto:ProjectsAtKubeCon@linuxfoundation.org",
-    "detailsUrl": "/resources/services/outreach-events#kubecon--cloudnativecon-project-opportunities"
+    "detailsUrl": "/resources/services/growth/events#kubecon--cloudnativecon-project-opportunities"
   },
   {
     "id": "project-meeting",
     "name": "In-person project meeting",
-    "category": "events",
+    "category": "growth",
     "description": "Meeting space for projects at KubeCon + CloudNativeCon.",
     "maturity": ["incubating", "graduated"],
     "request": "form-email",
     "url": "https://events.linuxfoundation.org/",
     "requestUrl": "mailto:ProjectsAtKubeCon@linuxfoundation.org",
-    "detailsUrl": "/resources/services/outreach-events#kubecon--cloudnativecon-project-opportunities"
+    "detailsUrl": "/resources/services/growth/events#kubecon--cloudnativecon-project-opportunities"
   },
   {
     "id": "maintainer-session",
     "name": "Maintainer track session",
-    "category": "events",
+    "category": "growth",
     "description": "Maintainer session at KubeCon + CloudNativeCon.",
     "maturity": ["incubating", "graduated"],
     "request": "form-email",
     "url": "https://events.linuxfoundation.org/",
     "requestUrl": "mailto:ProjectsAtKubeCon@linuxfoundation.org",
-    "detailsUrl": "/resources/services/outreach-events#kubecon--cloudnativecon-project-opportunities"
+    "detailsUrl": "/resources/services/growth/events#kubecon--cloudnativecon-project-opportunities"
   },
   {
     "id": "event-pr",
     "name": "Event PR support",
-    "category": "events",
+    "category": "growth",
     "description": "PR support at KubeCon + CloudNativeCon. Also open to TAGs and SIGs.",
     "maturity": ["incubating", "graduated"],
     "request": "form-email",
     "url": "https://events.linuxfoundation.org/",
     "requestUrl": "mailto:ProjectsAtKubeCon@linuxfoundation.org",
-    "detailsUrl": "/resources/services/outreach-events#kubecon--cloudnativecon-project-opportunities"
+    "detailsUrl": "/resources/services/growth/events#kubecon--cloudnativecon-project-opportunities"
   },
   {
     "id": "cncf-booth",
     "name": "CNCF booth at industry events",
-    "category": "events",
+    "category": "growth",
     "description": "CNCF sponsors industry and Linux Foundation events, often with a booth that maintainers can join and use as a home base.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "form-email",
     "url": "https://events.linuxfoundation.org/",
     "requestUrl": "mailto:ProjectsAtKubeCon@linuxfoundation.org",
-    "detailsUrl": "/resources/services/outreach-events#event-management"
+    "detailsUrl": "/resources/services/growth/events#event-management"
   },
   {
     "id": "community-groups",
     "name": "Community groups and Ambassadors",
-    "category": "events",
+    "category": "growth",
     "description": "Connect with the worldwide network of Cloud Native Community Groups and CNCF Ambassadors to raise awareness of your project.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://community.cncf.io/",
-    "detailsUrl": "/resources/services/outreach-events#event-management"
+    "detailsUrl": "/resources/services/growth/events#event-management"
   },
   {
     "id": "travel-funding",
     "name": "Travel funding",
-    "category": "events",
+    "category": "growth",
     "description": "Travel funding for non-corporate-backed developers. See each event's scholarship page for eligibility.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "form-email",
     "url": "https://events.linuxfoundation.org/",
-    "detailsUrl": "/resources/services/outreach-events#event-management"
+    "detailsUrl": "/resources/services/growth/events#event-management"
   },
   {
     "id": "intro-kubernetes",
     "name": "Introduction to Kubernetes (edX)",
-    "category": "training",
+    "category": "growth",
     "description": "Free introductory Kubernetes course.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://www.edx.org/course/introduction-to-kubernetes",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/growth/community-and-training#training-and-certification"
   },
   {
     "id": "kcna",
     "name": "Kubernetes and Cloud Native Associate (KCNA)",
-    "category": "training",
+    "category": "growth",
     "description": "Certification exam.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://www.cncf.io/certification/kcna/",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/growth/community-and-training#training-and-certification"
   },
   {
     "id": "cka",
     "name": "Certified Kubernetes Administrator (CKA)",
-    "category": "training",
+    "category": "growth",
     "description": "Certification exam.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://www.cncf.io/certification/cka/",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/growth/community-and-training#training-and-certification"
   },
   {
     "id": "ckad",
     "name": "Certified Kubernetes Application Developer (CKAD)",
-    "category": "training",
+    "category": "growth",
     "description": "Certification exam.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://www.cncf.io/certification/ckad/",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/growth/community-and-training#training-and-certification"
   },
   {
     "id": "prometheus-course",
     "name": "Monitoring Systems and Services with Prometheus",
-    "category": "training",
+    "category": "growth",
     "description": "Linux Foundation training course (LFS241).",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "none",
     "url": "https://training.linuxfoundation.org/training/monitoring-systems-and-services-with-prometheus-lfs241/",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/growth/community-and-training#training-and-certification"
   },
   {
     "id": "course-development",
     "name": "Project training course development",
-    "category": "training",
+    "category": "growth",
     "description": "Work with the Linux Foundation training team to develop self-paced online courses for a project.",
     "maturity": ["sandbox", "incubating", "graduated"],
     "request": "service-desk",
     "url": "https://www.cncf.io/certification/training/",
-    "detailsUrl": "/resources/services/cncf-support#certification-and-training-services"
+    "detailsUrl": "/resources/services/growth/community-and-training#training-and-certification"
   }
 ]

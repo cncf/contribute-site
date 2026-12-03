@@ -1,4 +1,5 @@
 ---
+sidebar_position: 3
 title: Cloud Infrastructure
 description: Cloud hosting help and credits for CNCF projects
 ---
@@ -20,3 +21,20 @@ that they will be granted.
 
 If you are a CNCF project maintainer, please apply through the
 [CNCF Service Desk](https://servicedesk.cncf.io) for any of these credits.
+
+## Requesting credits
+
+When you file the Service Desk ticket, include a detailed description of the
+request: the purpose, the services you need, and a rough monthly cost.
+
+Please keep in mind:
+
+- Code being run must be 100 percent open source and must not include any
+  sensitive data.
+- Available computing resources are limited, so we may ask you to reduce your
+  usage when there is high demand for credits. Please shut down unused
+  resources, use automation to terminate machines that don't need to run 24/7,
+  and use spot instances where applicable.
+- For Oracle credits, please plan to use no more than $3,000 USD per month.
+- The CNCF expects fair usage of allocated resources and reserves the right to
+  terminate infrastructure and revoke access if these rules are violated.

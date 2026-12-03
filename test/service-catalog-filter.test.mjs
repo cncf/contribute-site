@@ -25,7 +25,7 @@ const SERVICES = [
   {
     id: 'credly',
     name: 'Credly badges',
-    category: 'community',
+    category: 'growth',
     description: 'Digital badges for contributors',
     maturity: ['graduated'],
     request: 'form-email',
@@ -33,12 +33,19 @@ const SERVICES = [
   {
     id: 'blog',
     name: 'CNCF blog',
-    category: 'marketing',
+    category: 'growth',
     description: 'Submit LICENSE-free posts',
     maturity: ['incubating', 'graduated'],
     request: 'none',
   },
 ];
+
+const PROJECT_SERVICES = JSON.parse(
+  readFileSync(
+    new URL('../src/data/project-services.json', import.meta.url),
+    'utf8',
+  ),
+);
 
 const ids = (list) => list.map((s) => s.id);
 
@@ -70,7 +77,7 @@ describe('filterServices', () => {
   it('combines category, request, and search', () => {
     const f = {
       q: 'badge',
-      category: 'community',
+      category: 'growth',
       maturity: [],
       request: 'form-email',
     };
@@ -83,10 +90,10 @@ describe('filterServices', () => {
 });
 
 describe('query string', () => {
-  it('round-trips filters and drops unknown maturity levels', () => {
+  it('round-trips filters and drops unknown values', () => {
     const f = {
       q: 'ci runners',
-      category: 'ci-infra',
+      category: 'infrastructure',
       maturity: ['sandbox', 'graduated'],
       request: 'service-desk',
     };
@@ -94,17 +101,32 @@ describe('query string', () => {
     assert.deepEqual(filtersFromSearch('?maturity=bogus,sandbox').maturity, [
       'sandbox',
     ]);
+    assert.equal(filtersFromSearch('?category=unknown').category, '');
     assert.equal(filtersToSearch(EMPTY_FILTERS), '');
+  });
+
+  it('opens a saved filter in its current category and preserves the other filters', () => {
+    const filters = filtersFromSearch(
+      '?category=ci-infra&q=credits&maturity=sandbox&request=service-desk',
+    );
+    const results = filterServices(PROJECT_SERVICES, filters);
+    assert.ok(ids(results).includes('aws-credits'));
+    assert.ok(results.every((s) => s.category === 'infrastructure'));
+    assert.equal(
+      filtersToSearch(filters),
+      '?q=credits&category=infrastructure&maturity=sandbox&request=service-desk',
+    );
+  });
+
+  it('does not broaden bookmarks for category IDs that still exist', () => {
+    for (const { id } of CATEGORIES) {
+      assert.equal(filtersFromSearch(`?category=${id}`).category, id);
+    }
   });
 });
 
 describe('project-services.json', () => {
-  const data = JSON.parse(
-    readFileSync(
-      new URL('../src/data/project-services.json', import.meta.url),
-      'utf8',
-    ),
-  );
+  const data = PROJECT_SERVICES;
   const categories = new Set(CATEGORIES.map((c) => c.id));
   const methods = new Set(REQUEST_METHODS.map((m) => m.id));
 
