@@ -34,11 +34,11 @@ about 4 in 5 active users stayed under $500 of monthly usage, and the median
 user was well below that. The budget is a ceiling, not a target: it stops a
 runaway session at a known limit instead of letting it run unnoticed for days.
 
-|            | Monthly AI credit budget | Who it applies to                                                  |
-| ---------- | ------------------------ | ------------------------------------------------------------------ |
-| Default    | $500 per user            | Every maintainer in the program, automatically                     |
-| Exception  | Up to $1,500 per user    | Maintainers with a documented need, approved by CNCF, time-limited |
-| Above that | Case by case             | Reviewed jointly by CNCF and GitHub                                |
+|            | Monthly AI credit budget                   | Who it applies to                                                  |
+| ---------- | ------------------------------------------ | ------------------------------------------------------------------ |
+| Default    | $500 per user (50,000 AI credits)          | Every maintainer in the program, automatically                     |
+| Exception  | Up to $1,500 per user (150,000 AI credits) | Maintainers with a documented need, approved by CNCF, time-limited |
+| Above that | Case by case                               | Reviewed jointly by CNCF and GitHub                                |
 
 A few details:
 
@@ -93,10 +93,12 @@ spend by about a third while using Copilot more than before.
   agents left running or stuck in a loop. Ten agents running overnight cost ten
   times as much as one. Scope each run, set a time limit, and stop those that go
   off track.
-- **Check your own usage.** Check your usage and your quota by looking at the
-  Usage section of the
+- **Check your own usage.** Look at the Usage section of the
   [Copilot Features](https://github.com/settings/copilot/features) setting
-  panel.
+  panel. GitHub shows usage in AI credits, while budgets are set in dollars: 1
+  AI credit = $0.01, so divide credits by 100 to get dollars. For example,
+  12,000 credits is $120. See
+  [GitHub's billing docs](https://docs.github.com/en/copilot/concepts/billing/usage-based-billing-for-organizations-and-enterprises).
 - **Keep context small.** Short, focused sessions cost less and usually produce
   better results than one very long one.
 
