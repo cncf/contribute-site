@@ -1,5 +1,7 @@
 ---
 title: "Using Slack With a Screen Reader"
+sidebar_label: "Using Slack with screen reader"
+sidebar_position: 1
 description: Tips to help screen reader users use the Slack messaging application
 ---
 

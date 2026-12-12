@@ -1,6 +1,7 @@
 ---
 title: Deaf & Hard of Hearing Working Group
 sidebar_label: "Deaf & Hard of Hearing"
+sidebar_position: 8
 ---
 
 The CNCF Deaf and Hard of Hearing (deaf/hoh) initiative aims to empower and include individuals who are deaf or hard of hearing in the cloud native and open source communities. Our group’s mission is to create a supportive and inclusive environment within the cloud native and open source community.

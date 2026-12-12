@@ -1,5 +1,7 @@
 ---
 title: Regional and Linguistic Nuances
+sidebar_label: "Event: Regional nuances (Deaf & HH)"
+sidebar_position: 4
 description: >
   Guidance for event organizers and contributors on regional sign language differences,
   cross-regional terminology, and the current limitations of AI-based assistive tools.

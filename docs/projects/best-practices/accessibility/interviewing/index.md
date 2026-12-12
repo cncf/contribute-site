@@ -1,5 +1,7 @@
 ---
 title: Best practices for Interviewing Deaf or Hard of Hearing Candidates
+sidebar_label: "Human resources (Deaf & HH)"
+sidebar_position: 5
 description: A guide for Employers
 ---
 

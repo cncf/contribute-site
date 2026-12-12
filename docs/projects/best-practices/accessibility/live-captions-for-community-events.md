@@ -1,5 +1,7 @@
 ---
 title: "Live Captions for Community Events"
+sidebar_label: "Event: Live captions"
+sidebar_position: 3
 description: A free, open-source live captioning tool
 ---
 
