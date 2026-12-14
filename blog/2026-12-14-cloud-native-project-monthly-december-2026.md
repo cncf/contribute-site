@@ -34,9 +34,9 @@ slower than normal.
 
 <!-- truncate -->
 
-# Mentorship
+## Mentorship
 
-## LFX Mentorship 2027 Term 1: program proposals open January 6
+### LFX Mentorship 2027 Term 1: program proposals open January 6
 
 Bring your program ideas to
 [LFX Mentorship 2027 Term 1](https://github.com/cncf/mentoring/tree/main/programs/lfx-mentorship/2027/01-Mar-May)
@@ -55,7 +55,7 @@ Key dates:
 When mentee applications open on February 3, please point new contributors to
 your project's proposal.
 
-## Google Summer of Code 2027: organization applications January 18 to February 2
+### Google Summer of Code 2027: organization applications January 18 to February 2
 
 Google has opened the
 [2027 cycle](https://opensource.googleblog.com/2026/12/collaborate-code-create-gsoc-2027-is-here.html).
@@ -67,9 +67,9 @@ PR method for GSoC proposals. Details to follow in January.
 Questions? Ask in #cncf-mentoring on CNCF Slack or email
 [natew@cncf.io](mailto:natew@cncf.io).
 
-# AI tools for maintainers
+## AI tools for maintainers
 
-## Claude Ultra: free for six months
+### Claude Ultra: free for six months
 
 Anthropic is giving CNCF maintainers free access to Claude Ultra, their top-tier
 plan. There are 3,000 codes, each good for six months for one person. If you
@@ -80,7 +80,7 @@ your GitHub handle and your current Claude plan.
 [Read the full post](https://contribute.cncf.io/blog/2026/11/11/free-claude-ultra-for-cncf-maintainers/)
 for how the six months work.
 
-## Keeping GitHub Copilot Sustainable for CNCF Maintainers
+### Keeping GitHub Copilot Sustainable for CNCF Maintainers
 
 Thanks to GitHub, Copilot Enterprise has been free for CNCF maintainers since
 December 2025. Usage has grown faster than we expected, mostly from agents left
@@ -93,9 +93,9 @@ by case. Open a request with the
 [Read the full post](https://contribute.cncf.io/blog/2026/11/30/keeping-github-copilot-sustainable/)
 for tips on getting the most out of your budget.
 
-# TechDocs
+## TechDocs
 
-## CNCF TechDocs Public Meetings
+### CNCF TechDocs Public Meetings
 
 Have a question about your project’s docs or website? Bring it to the CNCF Tech
 Writers Public Meeting. CNCF technical writers answer questions about your site,
@@ -107,7 +107,7 @@ your docs, and how to improve them. Sandbox projects are especially welcome.
 
 Office hours run on the fourth Wednesday of every month.
 
-# Upcoming dates of interest
+## Upcoming dates of interest
 
 Please bookmark our new
 [Call for Papers page](https://contribute.cncf.io/events/cfp/) to keep on top of
@@ -122,7 +122,7 @@ upcoming opportunities. Some highlights:
 | **5 February 2027, 23:59 CEST**   | [Apply for a KubeCon EU 2027 registration scholarship](https://www.surveymonkey.com/r/KCCNCEU27)                                                                           | Dan Kohn Scholarship. Complimentary All-Access pass, travel not included. Notifications 12 February. |
 | **14-18 March 2027**              | [Register for Maintainer Summit and KubeCon + CloudNativeCon Europe](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/features-add-ons/maintainer-summit/) | Barcelona. Maintainer Summit is 14 March and needs a KubeCon registration. KubeCon runs 15-18 March. |
 
-# LFX Insights 2026 Wrapped: Your project's year in open source
+## LFX Insights 2026 Wrapped: Your project's year in open source
 
 The CNCF welcomed 17 new projects in 2026 (to date, with a handful of Sandbox
 applications left for the TOC to vote on), growing to 241 active projects
