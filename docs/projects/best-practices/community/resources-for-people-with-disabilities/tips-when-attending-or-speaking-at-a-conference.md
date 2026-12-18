@@ -1,5 +1,7 @@
 ---
 title: "Tips for deaf/hoh conference attendees"
+sidebar_label: "Deaf & HH conference attendees"
+sidebar_position: 2
 description: Tips when attending or speaking at a conference that doesn't provide proper accommodations
 ---
 

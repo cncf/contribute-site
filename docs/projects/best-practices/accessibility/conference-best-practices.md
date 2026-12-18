@@ -1,6 +1,7 @@
 ---
 title: "Best practices for an inclusive and welcoming conference"
-sidebar_label: "Inclusive conference best practices"
+sidebar_label: "Event organizers (Deaf & HH)"
+sidebar_position: 1
 description: This is a living document, so please be sure to check regularly for updates.
 ---
 
