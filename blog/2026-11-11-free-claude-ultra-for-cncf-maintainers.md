@@ -46,7 +46,7 @@ Anthropic also requires that you:
 - **End:** If you're on the Free plan, your account returns to Free after six
   months. If you currently pay for a different Claude plan, there are a few
   extra steps. We'll send the full details with your code. See the
-  [Claude Ultra FAQ](/resources/services/claude-ultra-faq).
+  [Claude Ultra FAQ](/resources/services/tools/claude-ultra-faq).
 
 ## How to request a code
 
@@ -54,12 +54,12 @@ Anthropic also requires that you:
    [https://servicedesk.cncf.io/](https://servicedesk.cncf.io/).
 2. **Submit a request:** Select the **Program Management** category.
 3. **Provide details:** In your ticket, include your GitHub handle and the
-   personal Claude plan you're on today: None/Free, Pro, Max, or Ultra. If
-   it's paid, say whether you pay on the web or through the App Store or
-   Google Play. The gift works differently for each plan, so this helps us
-   send the right instructions with your code. If you're unsure how the gift
-   applies to your plan, check the
-   [Claude Ultra FAQ](/resources/services/claude-ultra-faq).
+   personal Claude plan you're on today: None/Free, Pro, Max, or Ultra. If it's
+   paid, say whether you pay on the web or through the App Store or Google Play.
+   The gift works differently for each plan, so this helps us send the right
+   instructions with your code. If you're unsure how the gift applies to your
+   plan, check the
+   [Claude Ultra FAQ](/resources/services/tools/claude-ultra-faq).
 
 ## Questions and more info
 
