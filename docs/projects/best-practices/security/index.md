@@ -87,6 +87,63 @@ In addition to scanning your code for identifying vulnerabilities and errors, ma
 
 For further information on securing the code repository, we recommend reviewing the **GitOps section** of the [CNCF Cloud Native Security Whitepaper](https://github.com/cncf/tag-security/blob/main/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper.md#gitopsnew-in-v2) and the **Control Environments** sections of the CNCF Software Supply Chain Best Practices paper[[2]]
 
+## 1.4 CI/CD pipeline protection (GitHub Actions)
+
+Workflows run with the repository `GITHUB_TOKEN`, with repository and environment secrets, and often with release or cloud credentials. A compromised workflow or third-party action can change code, publish artifacts or leak credentials without any change going through review. In March 2025, version tags of the `tj-actions/changed-files` action were changed to point to a malicious commit, and workflows that referenced the action by tag printed their CI/CD secrets to the workflow logs (CVE-2025-30066). The measures below reduce this exposure. They apply to every file under `.github/workflows/`, including workflows added by bots or copied from templates.
+
+### Pin third-party actions by commit SHA
+
+Reference each third-party action by its full-length commit SHA and keep the version in a comment, for example `uses: owner/action@<full-length-commit-sha> # v1.2.3`. A tag or branch can be moved to different code, while a commit SHA cannot. Dependabot and Renovate can keep pinned actions up to date by updating the SHA and the comment together. Organization and repository administrators can enforce pinning with the **Require actions to be pinned to a full-length commit SHA** policy and can limit which actions are allowed. GitHub also documents workflow dependency lockfiles as a further option. For details, see [GitHub Docs - Secure use reference](https://docs.github.com/en/actions/reference/security/secure-use) and [GitHub Docs - Managing GitHub Actions settings for a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository).
+
+### Default the `GITHUB_TOKEN` to read-only
+
+Under **Workflow permissions** in the repository or organization settings, choose the restricted setting, which gives the `GITHUB_TOKEN` read access to contents and packages only. Leave **Allow GitHub Actions to create and approve pull requests** disabled unless a workflow needs it. In each workflow, set a top-level `permissions` key to `{}` or to `contents: read` and grant write scopes only in the jobs that need them. An action can read the token through the `github.token` context even when the workflow does not pass it in, so the job permissions are the real limit. When a workflow needs access that the `GITHUB_TOKEN` cannot provide, prefer a GitHub App installation token to a maintainer's personal access token. For details, see [GitHub Docs - Use GITHUB_TOKEN for authentication in workflows](https://docs.github.com/en/actions/tutorials/authenticate-with-github_token).
+
+### Use OIDC instead of stored cloud credentials
+
+For cloud providers and registries that support OpenID Connect (OIDC), let the job exchange its OIDC token for short-lived credentials instead of storing long-lived keys as secrets. The job needs the `id-token: write` permission. On the provider side, restrict the trust policy with the `sub` claim to the exact repository and to the branch, tag or environment that is allowed to deploy, for example `repo:<org>/<repo>:environment:release`. A condition that matches a whole organization, or every ref of a repository with a wildcard, lets far more workflows assume the role than intended. Repositories created after 15 July 2026 use a default subject format that includes owner and repository IDs, so check the format before writing the condition. For details, see [GitHub Docs - OpenID Connect](https://docs.github.com/en/actions/concepts/security/openid-connect) and [GitHub Docs - Security harden deployments](https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments).
+
+### Treat pull requests and event text as untrusted input
+
+Workflows triggered by `pull_request_target` and `workflow_run` are privileged: they can have write access to the repository and can read its secrets. Do not check out, build or test pull request code in these workflows. Use `pull_request` for building and testing contributions, and keep `pull_request_target` for jobs that only label, comment or triage. Enable approval for workflow runs on fork pull requests from outside contributors, so that a maintainer looks at the change before it runs.
+
+Fields such as issue and pull request titles and bodies, comment bodies, branch names and commit messages are controlled by the person who created the event. Do not place them directly in a `run:` script with `${{ }}` expressions, because the value becomes part of the script. Pass the value through an intermediate environment variable and quote it in the script. For details, see [GitHub Security Lab - Preventing pwn requests](https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/), [GitHub Security Lab - Untrusted input](https://securitylab.github.com/resources/github-actions-untrusted-input/) and [GitHub Docs - Approving workflow runs from forks](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/approve-runs-from-forks).
+
+### Protect release workflows with environments
+
+Run jobs that publish releases, push images or deploy in a GitHub environment with required reviewers, **Prevent self-review** enabled, and deployment branches or tags limited to release refs. Store release credentials as environment secrets, so that jobs outside the environment cannot read them. Required reviewers are available for public repositories on all current GitHub plans. For details, see [GitHub Docs - Managing environments for deployment](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments).
+
+### Add approval gates for workflows that run AI agents
+
+Some projects run AI agents from workflows to triage issues, review pull requests or propose code changes. These agents read the same untrusted event text described above, and that text can carry instructions aimed at the agent (indirect prompt injection). Give agent jobs the smallest token permissions and no release or cloud credentials. Run them only on events from trusted actors, or after a maintainer approves the run. Route every change an agent proposes through a pull request that a maintainer reviews, and never let an agent job approve or merge its own output. For background, see [OWASP GenAI Security Project - LLM01 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/).
+
+### Check workflows automatically
+
+OpenSSF Scorecard (see [section 6](#6-openssf-security-scorecards)) reports on several of these measures through its `Dangerous-Workflow`, `Token-Permissions` and `Pinned-Dependencies` checks. Workflow linters such as [zizmor](https://docs.zizmor.sh/) and [actionlint](https://github.com/rhysd/actionlint) detect script injection and other risky patterns in workflow files and can run as a required status check on every pull request.
+
+### Checklist
+
+- [ ] Every third-party action is pinned to a full-length commit SHA, and Dependabot or Renovate keeps the pins current.
+- [ ] The default `GITHUB_TOKEN` permission is read-only, and each job declares only the permissions it needs.
+- [ ] Cloud and registry access uses OIDC with a trust policy scoped by the `sub` claim, and no long-lived cloud keys are stored as secrets.
+- [ ] No `pull_request_target` or `workflow_run` workflow checks out or runs pull request code.
+- [ ] No `run:` script interpolates event text directly; values pass through quoted environment variables.
+- [ ] Fork pull request workflows from outside contributors need maintainer approval before they run.
+- [ ] Release and deployment jobs run in a protected environment with required reviewers.
+- [ ] Workflows that run AI agents have minimal permissions, no release credentials, and a human review step before any privileged action.
+- [ ] Scorecard and a workflow linter run on every pull request.
+
+### References for this section
+
+1. [GitHub Docs - Secure use reference](https://docs.github.com/en/actions/reference/security/secure-use)
+2. [GitHub Docs - Use GITHUB_TOKEN for authentication in workflows](https://docs.github.com/en/actions/tutorials/authenticate-with-github_token)
+3. [GitHub Docs - OpenID Connect](https://docs.github.com/en/actions/concepts/security/openid-connect)
+4. [GitHub Docs - Managing environments for deployment](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments)
+5. [GitHub Advisory Database - CVE-2025-30066, tj-actions/changed-files](https://github.com/advisories/GHSA-mrrh-fwg8-r2c3)
+6. [GitHub Security Lab - Keeping your GitHub Actions and workflows secure, Part 1 and Part 2](https://securitylab.github.com/resources/github-actions-preventing-pwn-requests/)
+7. [OpenSSF Scorecard - Checks](https://github.com/ossf/scorecard/blob/main/docs/checks.md)
+8. [OWASP GenAI Security Project - LLM01 Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/)
+
 ## 2. Self-assessment
 
 CNCF Technical Advisory Group for Security states that the self-assessment is the initial document for projects to begin thinking about the security of their project, determining gaps in their security, and preparing any security documentation for their users.
