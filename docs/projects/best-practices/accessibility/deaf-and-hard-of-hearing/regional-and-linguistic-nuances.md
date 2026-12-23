@@ -3,6 +3,8 @@ title: Regional and Linguistic Nuances
 description: >
   Guidance for event organizers and contributors on regional sign language differences,
   cross-regional terminology, and the current limitations of AI-based assistive tools.
+sidebar_label: "Event: Regional nuances"
+sidebar_position: 2
 ---
 
 # Regional and Linguistic Nuances
@@ -134,3 +136,8 @@ angled seating.
 Automated sign language recognition tools should be categorized as **experimental assistive technology**,
 never as a substitute for qualified human interpreter pairs. Event budgets must treat certified human
 interpreters as a core infrastructure requirement.
+
+## Related guides
+
+- [Best practices for an inclusive and welcoming conference](./conference-best-practices.md)
+- [Tips for deaf/hoh conference attendees](../../community/resources-for-accommodations/tips-when-attending-or-speaking-at-a-conference.md)
