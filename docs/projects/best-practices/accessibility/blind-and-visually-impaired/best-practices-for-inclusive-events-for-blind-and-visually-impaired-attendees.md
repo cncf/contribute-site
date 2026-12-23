@@ -1,6 +1,8 @@
 ---
 title: "Best Practices for Inclusive Events for Blind and Visually Impaired Attendees"
 description: A guide to creating events that enable full participation, by visually impaired attendees and speakers
+sidebar_label: "Event organizers"
+sidebar_position: 1
 ---
 
 # Best Practices for Inclusive Events for Blind and Visually Impaired Attendees

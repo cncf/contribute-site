@@ -1,7 +1,8 @@
 ---
 title: "Best practices for an inclusive and welcoming conference"
-sidebar_label: "Inclusive conference best practices"
+sidebar_label: "Event organizers"
 description: This is a living document, so please be sure to check regularly for updates.
+sidebar_position: 1
 ---
 
 Understanding the unique needs and preferences of deaf and hard of hearing (deaf/hoh) individuals is crucial in creating an inclusive and accessible conference experience. This guide is specifically designed to assist you in this process, ensuring that your event is not only welcoming and accommodating, but also tailored to enable deaf and hard of hearing attendees to actively participate and enjoy a fulfilling experience.
@@ -318,3 +319,8 @@ If you must choose one due to budget constraints:
 - If your DHH attendees primarily use sign language: prioritize interpreter pairs.
 - If your DHH attendees primarily use speech and lipreading: prioritize professional CART.
 - If you don't know: ask attendees directly during registration. Never assume.
+
+## Related guides
+
+- [Regional and Linguistic Nuances](./regional-and-linguistic-nuances.md)
+- [Tips for deaf/hoh conference attendees](../../community/resources-for-accommodations/tips-when-attending-or-speaking-at-a-conference.md)
