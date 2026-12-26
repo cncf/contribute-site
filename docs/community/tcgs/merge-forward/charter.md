@@ -41,10 +41,9 @@ and the number who keep it running.
 ## What we do
 
 - Run community groups where members meet peers who share their experience.
-- Hold monthly meetings open to everyone, on the first Tuesday of the month at
+- Hold monthly meetings open to everyone.
   9am PT / 12pm ET / 6pm CET.
-- Put members at different stages of their careers in regular contact, so
-  mentorship happens on its own.
+- Connect people from underrepresented groups with each other and with allies, creating an environment that fosters mentorship. 
 - Teach allies, maintainers, and project leads how to support contributors from
   any background.
 
@@ -81,10 +80,10 @@ one.
 
 ## How we're organized
 
-**Co-leads** set direction, run the monthly meetings, handle communications, and
+**Group Co-leads** set direction, run the monthly meetings, handle communications, and
 represent Merge Forward within the CNCF.
 
-**Group leads** run their group's activities and bring its needs to the wider
+**Group Co-leads** run their group's activities and bring its needs to the wider
 Merge Forward community.
 
 **Decisions** happen in the open, in the monthly meeting or in #merge-forward.

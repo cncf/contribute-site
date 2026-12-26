@@ -12,15 +12,15 @@ Merge Forward (MF) includes several roles that are critical to the group's
 success. The group will have many members, all serving in varying capacities,
 including:
 
-1. Group Chairs
-2. Group Leads
+Merge Forward Co-Leads
+2. Subgroup Co-Leads
 3. Project Leads
 4. Active Community Members
 
 Members fulfilling any roles in Merge Forward are responsible for understanding
 and abiding by the governance and policies defined in this group.
 
-## Role of members (Chairs, Leads, and Project Leads)
+## Role of members (Co-Leads and Project Leads)
 
 The primary role of a member is to contribute expertise to the group.
 
@@ -37,8 +37,8 @@ The primary role of a member is to contribute expertise to the group.
 
 ### Managing membership
 
-- Membership disagreements may be escalated to the Chairs. Disagreements among
-  the Chairs may be escalated to a Merge Forward Oversight Committee.
+- Membership disagreements may be escalated to the Leads. Disagreements among
+  the Leads may be escalated to a Merge Forward Co-Leads.
 - Members MAY decide to step down at any time and optionally propose a
   replacement.
 
@@ -55,13 +55,13 @@ The primary role of a member is to contribute expertise to the group.
 
 ## Role of Project Leads
 
-Project Leads lead specific MF-wide projects or projects within a CW/WG.
+Project Leads lead specific MF-wide projects or projects within MF or a subgroup.
 Deliverables have been defined in the project description or agreed upon during
 a meeting. Project Leads are nominated and approved by the following process:
 
 1. Project Lead actively participates in the group, initiates the proposal or
    volunteers to take on a project that has been prioritized by the group.
-2. A Chair or Lead nominates a candidate or requests the community to nominate
+2. A Lead nominates a candidate or requests the community to nominate one
    in a Slack thread.
 3. The nomination is communicated on Slack and at the following monthly meeting.
 4. The "Discussion" post is updated with the assignment of the project lead as
@@ -81,7 +81,7 @@ Project leads are responsible for the following:
 ### Role of a Project Facilitator
 
 Project facilitators support project leads. Proposals must have a Project
-Facilitator or Chair working as an active sponsor.
+Facilitator or Lead working as an active sponsor.
 
 The general list of activities for Project Facilitators is:
 
@@ -99,7 +99,7 @@ The general list of activities for Project Facilitators is:
     - Verify the scope and proposed deliverables of the project are in alignment
       with the [Charter](./charter.md) prior to recommendation of becoming a
       project.
-    - Provide the Chairs and others on the leadership team with updates.
+    - Provide the Lead and others on the leadership team with updates.
     - Keep the issue up to date for the project lead(s) if they don't have write
       access to do so.
     - Provide guardrails and guidance to the project and project lead(s) as
