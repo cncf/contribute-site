@@ -39,7 +39,7 @@ The CNCF has five active Technical Advisory Groups organized by domain:
 Improving the developer experience in cloud native environments through better tools, frameworks, and practices.
 
 **Leadership**: 3 Chairs, 5 Tech Leads  
-**TOC Liaisons**: Mauricio Salatino ([@salaboy](https://github.com/salaboy)), Ahmed Bebars ([@abebars](https://github.com/abebars)), Joseph Sandoval ([@jrsapi](https://github.com/jrsapi))
+**TOC Liaisons**: Ahmed Bebars ([@abebars](https://github.com/abebars)), Joseph Sandoval ([@jrsapi](https://github.com/jrsapi)), Mauricio Salatino ([@salaboy](https://github.com/salaboy))
 
 - [Learn more →](./developer-experience/index.md)
 - [Slack: #tag-developer-experience](https://cloud-native.slack.com/archives/C08KGCXB458)
@@ -55,8 +55,8 @@ Improving the developer experience in cloud native environments through better t
 
 Developing practices, standards, and assessments for core cloud native infrastructure to enable scalable, resilient, secure, and performant systems.
 
-**Leadership**: 3 Chairs, 5 Tech Leads  
-**TOC Liaisons**: Brandt Keller ([@brandtkeller](https://github.com/brandtkeller)), Faseela K ([@kfaseela](https://github.com/kfaseela)), Alex Chircop ([@chira001](https://github.com/chira001))
+**Leadership**: 3 Chairs, 6 Tech Leads  
+**TOC Liaisons**: Alex Chircop ([@chira001](https://github.com/chira001)), Brandt Keller ([@brandtkeller](https://github.com/brandtkeller)), Faseela K ([@kfaseela](https://github.com/kfaseela))
 
 - [Learn more →](./infrastructure/index.md)
 - [Slack: #tag-infrastructure](https://cloud-native.slack.com/archives/C08KBH3RA1K)
@@ -73,7 +73,7 @@ Developing practices, standards, and assessments for core cloud native infrastru
 Dedicated to operational resilience and reliability practices in cloud native systems.
 
 **Leadership**: 3 Chairs, 5 Tech Leads  
-**TOC Liaisons**: Chad Beaudin ([@chadbeaudin](https://github.com/chadbeaudin)), Faseela K ([@kfaseela](https://github.com/kfaseela)), Mauricio Salatino ([@salaboy](https://github.com/salaboy)), Mario Fahlandt ([@mfahlandt](https://github.com/mfahlandt)), Jeremy Rickard ([@jeremyrickard](https://github.com/jeremyrickard))
+**TOC Liaisons**: Chad Beaudin ([@chadbeaudin](https://github.com/chadbeaudin)), Faseela K ([@kfaseela](https://github.com/kfaseela)), Jeremy Rickard ([@jeremyrickard](https://github.com/jeremyrickard)), Mario Fahlandt ([@mfahlandt](https://github.com/mfahlandt)), Mauricio Salatino ([@salaboy](https://github.com/salaboy))
 
 - [Learn more →](./operational-resilience/index.md)
 - [Slack: #tag-operational-resilience](https://cloud-native.slack.com/archives/C08KGDENK34)
@@ -107,7 +107,7 @@ Addressing security and compliance concerns in cloud native systems through best
 Defining practices and standards for cloud native workload execution within systems, applications, and architectures.
 
 **Leadership**: 3 Chairs, 5 Tech Leads  
-**TOC Liaisons**: Alex Chircop ([@chira001](https://github.com/chira001)), Jeremy Rickard ([@jeremyrickard](https://github.com/jeremyrickard)), Joseph Sandoval ([@jrsapi](https://github.com/jrsapi)), Chad Beaudin ([@chadbeaudin](https://github.com/chadbeaudin))
+**TOC Liaisons**: Alex Chircop ([@chira001](https://github.com/chira001)), Chad Beaudin ([@chadbeaudin](https://github.com/chadbeaudin)), Jeremy Rickard ([@jeremyrickard](https://github.com/jeremyrickard)), Joseph Sandoval ([@jrsapi](https://github.com/jrsapi))
 
 - [Learn more →](./workloads-foundation/index.md)
 - [Slack: #tag-workloads-foundation](https://cloud-native.slack.com/archives/C08K71W9HAS)

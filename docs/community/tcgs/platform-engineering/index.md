@@ -112,8 +112,8 @@ To become an organizer or learn more about current organizers, check the group's
 
 ### TOC Liaisons
 
-- Brandt Keller ([@brandtkeller](https://github.com/brandtkeller))
 - Alex Chircop ([@chira001](https://github.com/chira001))
+- Brandt Keller ([@brandtkeller](https://github.com/brandtkeller))
 
 ## Use Cases
 

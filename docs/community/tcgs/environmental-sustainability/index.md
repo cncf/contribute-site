@@ -59,6 +59,11 @@ Technical Community Groups are led by community organizers who facilitate meetin
 
 To become an organizer or learn more about current organizers, check the group's page on [community.cncf.io](https://community.cncf.io/cloud-native-sustainability/) or reach out via the CNCF Slack.
 
+### TOC Liaisons
+
+- Faseela K ([@kfaseela](https://github.com/kfaseela))
+- Kevin Wang ([@kevin-wangzefeng](https://github.com/kevin-wangzefeng))
+
 ## Resources
 
 ### CNCF Resources

@@ -5,6 +5,7 @@
 # Root OWNERS (CNCF staff) are inherited as well.
 approvers:
   - castrojo
+  - catblade
   - jeefy
   - kerthcet
   - krook
@@ -19,6 +20,7 @@ approvers:
 
 reviewers:
   - castrojo
+  - catblade
   - jeefy
   - kerthcet
   - krook

@@ -19,25 +19,26 @@ Data, Storage, Network, DNS, Compute, Service Mesh, Infrastructure-as-Code, Edge
 
 | Name | GitHub | Organization | Term |
 |------|--------|--------------|------|
-| Dylan Page | [@GenPage](https://github.com/GenPage) | - | 2025-07-01 to 2027-06-30 |
-| Kashif Khan | [@kashifest](https://github.com/kashifest) | - | 2025-07-01 to 2027-06-30 |
+| Dylan Page | [@GenPage](https://github.com/GenPage) | San Francisco Compute | 2025-07-01 to 2027-06-30 |
+| Kashif Khan | [@kashifest](https://github.com/kashifest) | Ericsson | 2025-07-01 to 2027-06-30 |
 | Xing Yang | [@xing-yang](https://github.com/xing-yang) | - | 2026-06-09 to 2028-06-30 |
 
 ### Tech Leads
 
 | Name | GitHub | Organization | Term |
 |------|--------|--------------|------|
-| Alexa Griffith | [@alexagriffith](https://github.com/alexagriffith) | - | 2025-07-02 to 2027-06-30 |
-| Antonio Ojea | [@aojea](https://github.com/aojea) | - | 2025-07-02 to 2027-06-30 |
-| Mesut Özdil | [@moezdil](https://github.com/moezdil) | - | 2026-07-07 to 2028-07-06 |
-| Thomas Schuetz | [@thschue](https://github.com/thschue) | TSC Labs | 2026-07-07 to 2028-07-06 |
-| Zhonghu Xu | [@hzxuzhonghu](https://github.com/hzxuzhonghu) | - | 2025-07-02 to 2027-06-30 |
+| Alexa Griffith | [@alexagriffith](https://github.com/alexagriffith) | Red Hat | 2025-07-02 to 2027-06-30 |
+| Antonio Ojea | [@aojea](https://github.com/aojea) | Google LLC | 2025-07-02 to 2027-06-30 |
+| Josh Gavant | [@joshgav](https://github.com/joshgav) | Red Hat LLC | 2026-09-23 to 2028-07-06 |
+| Mesut Oezdil | [@moezdil](https://github.com/moezdil) | HAMi | 2026-07-07 to 2028-07-06 |
+| Thomas Schütz | [@thschue](https://github.com/thschue) | TSC Labs | 2026-07-07 to 2028-07-06 |
+| Zhonghu Xu | [@hzxuzhonghu](https://github.com/hzxuzhonghu) | Alibaba (China) Co., Ltd. / 阿里巴巴（中国）有限公司 | 2025-07-02 to 2027-06-30 |
 
 ### TOC Liaisons
 
+- Alex Chircop ([@chira001](https://github.com/chira001))
 - Brandt Keller ([@brandtkeller](https://github.com/brandtkeller))
 - Faseela K ([@kfaseela](https://github.com/kfaseela))
-- Alex Chircop ([@chira001](https://github.com/chira001))
 
 ## Meetings
 

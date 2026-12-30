@@ -19,25 +19,25 @@ Databases, Microservices, Streaming, Messaging, API Management, Dev Frameworks.
 
 | Name | GitHub | Organization | Term |
 |------|--------|--------------|------|
-| Daniel Oh | [@danieloh30](https://github.com/danieloh30) | - | 2025-07-01 to 2027-06-30 |
-| Graziano Casto | [@graz-dev](https://github.com/graz-dev) | - | 2026-06-09 to 2028-06-30 |
+| Daniel Oh | [@danieloh30](https://github.com/danieloh30) | IBM | 2025-07-01 to 2027-06-30 |
+| Graziano Casto | [@graz-dev](https://github.com/graz-dev) | Akuity, Inc. | 2026-06-09 to 2028-06-30 |
 | Mona Borham | [@SwEngin](https://github.com/SwEngin) | - | 2025-07-01 to 2027-06-30 |
 
 ### Tech Leads
 
 | Name | GitHub | Organization | Term |
 |------|--------|--------------|------|
-| Joshua Bezaleel Abednego | [@joshuabezaleel](https://github.com/joshuabezaleel) | - | 2025-07-02 to 2027-06-30 |
+| Joshua Bezaleel Abednego | [@joshuabezaleel](https://github.com/joshuabezaleel) | GoTo Financial | 2025-07-02 to 2027-06-30 |
 | Julien Semaan | [@julsemaan](https://github.com/julsemaan) | - | 2025-07-02 to 2027-06-30 |
-| Kevin Dubois | [@kdubois](https://github.com/kdubois) | - | 2026-07-07 to 2028-07-06 |
-| Mélony QIN | [@cloudmelon](https://github.com/cloudmelon) | - | 2025-07-02 to 2027-06-30 |
-| Sean McGinnis | [@stmcginnis](https://github.com/stmcginnis) | - | 2026-07-07 to 2028-07-06 |
+| Kevin Dubois | [@kdubois](https://github.com/kdubois) | IBM | 2026-07-07 to 2028-07-06 |
+| Mélony Y. Qin | [@cloudmelon](https://github.com/cloudmelon) | iMelonArt | 2025-07-02 to 2027-06-30 |
+| Sean McGinnis | [@stmcginnis](https://github.com/stmcginnis) | Lambda | 2026-07-07 to 2028-07-06 |
 
 ### TOC Liaisons
 
-- Mauricio Salatino ([@salaboy](https://github.com/salaboy))
 - Ahmed Bebars ([@abebars](https://github.com/abebars))
 - Joseph Sandoval ([@jrsapi](https://github.com/jrsapi))
+- Mauricio Salatino ([@salaboy](https://github.com/salaboy))
 
 ## Meetings
 

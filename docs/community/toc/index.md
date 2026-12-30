@@ -36,6 +36,7 @@ The technical direction of the ecosystem is problem-centric. The TOC encourages 
 | Name | GitHub | Term | Appointment Type | Role |
 |------|--------|------|------------------|------|
 | **Karena Angell** | [@angellk](https://github.com/angellk) | 2025-03-04 to 2027-03-04 | GB-appointed | **TOC Chair** |
+| **Kevin Wang** | [@kevin-wangzefeng](https://github.com/kevin-wangzefeng) | 2026-05-12 to 2028-05-12 | GB-appointed | **TOC Vice-Chair** |
 | Ahmed Bebars | [@abebars](https://github.com/abebars) | 2026-05-12 to 2028-05-12 | EndUser-appointed | Member |
 | Alex Chircop | [@chira001](https://github.com/chira001) | 2025-03-04 to 2027-03-04 | TOC-appointed | Member |
 | Brandt Keller | [@brandtkeller](https://github.com/brandtkeller) | 2026-05-12 to 2028-05-12 | TOC-appointed | Member |
@@ -43,7 +44,6 @@ The technical direction of the ecosystem is problem-centric. The TOC encourages 
 | Faseela K | [@kfaseela](https://github.com/kfaseela) | 2025-03-04 to 2027-03-04 | GB-appointed | Member |
 | Jeremy Rickard | [@jeremyrickard](https://github.com/jeremyrickard) | 2025-03-04 to 2027-03-04 | GB-appointed | Member |
 | Joseph Sandoval | [@jrsapi](https://github.com/jrsapi) | 2026-05-12 to 2028-05-12 | GB-appointed | Member |
-| Kevin Wang | [@kevin-wangzefeng](https://github.com/kevin-wangzefeng) | 2026-05-12 to 2028-05-12 | GB-appointed | Member |
 | Mario Fahlandt | [@mfahlandt](https://github.com/mfahlandt) | 2026-05-12 to 2028-05-12 | GB-appointed | Member |
 | Mauricio Salatino | [@salaboy](https://github.com/salaboy) | 2026-05-12 to 2028-05-12 | Maintainer-appointed | Member |
 
@@ -52,7 +52,7 @@ The technical direction of the ecosystem is problem-centric. The TOC encourages 
 | Name | GitHub | Term | Appointment Type |
 |------|--------|------|------------------|
 | Katie Gamanji | [@kgamanji](https://github.com/kgamanji) | 2026-05-12 to 2027-05-12 | GB-appointed |
-| Ricardo Aravena | [@raravena80](https://github.com/raravena80) | 2026-05-12 to 2027-05-12 | GB-appointed |
+| Ricardo Aravena | [@raravena80](https://github.com/raravena80) | 2026-05-12 to 2027-05-12 | TOC-appointed |
 
 TOC Alternates are non-voting members of the TOC who step in when a voting member is unavailable.
 
