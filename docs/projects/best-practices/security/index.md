@@ -93,7 +93,7 @@ Workflows run with the repository `GITHUB_TOKEN`, with repository and environmen
 
 ### Pin third-party actions by commit SHA
 
-Reference each third-party action by its full-length commit SHA and keep the version in a comment, for example `uses: owner/action@<full-length-commit-sha> # v1.2.3`. A tag or branch can be moved to different code, while a commit SHA cannot. Dependabot and Renovate can keep pinned actions up to date by updating the SHA and the comment together. Organization and repository administrators can enforce pinning with the **Require actions to be pinned to a full-length commit SHA** policy and can limit which actions are allowed. GitHub also documents workflow dependency lockfiles as a further option. For details, see [GitHub Docs - Secure use reference](https://docs.github.com/en/actions/reference/security/secure-use) and [GitHub Docs - Managing GitHub Actions settings for a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository).
+Reference each third-party action by its full-length commit SHA and keep the version in a comment, for example `uses: owner/action@<full-length-commit-sha> # v1.2.3`. A mutable tag or branch can be moved to different code, while a commit SHA cannot. Dependabot and Renovate can keep pinned actions up to date by updating the SHA and the comment together. Organization and repository administrators can enforce pinning with the **Require actions to be pinned to a full-length commit SHA** policy and can limit which actions are allowed. GitHub also documents workflow dependency lockfiles as a further option. For details, see [GitHub Docs - Secure use reference](https://docs.github.com/en/actions/reference/security/secure-use) and [GitHub Docs - Managing GitHub Actions settings for a repository](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository).
 
 ### Default the `GITHUB_TOKEN` to read-only
 
@@ -119,7 +119,7 @@ Some projects run AI agents from workflows to triage issues, review pull request
 
 ### Check workflows automatically
 
-OpenSSF Scorecard (see [section 6](#6-openssf-security-scorecards)) reports on several of these measures through its `Dangerous-Workflow`, `Token-Permissions` and `Pinned-Dependencies` checks. Workflow linters such as [zizmor](https://docs.zizmor.sh/) and [actionlint](https://github.com/rhysd/actionlint) detect script injection and other risky patterns in workflow files and can run as a required status check on every pull request.
+OpenSSF Scorecard (see [section 6](#6-openssf-security-scorecards)) reports on several of these measures through its `Dangerous-Workflow`, `Token-Permissions` and `Pinned-Dependencies` checks. Workflow linters such as [zizmor](https://docs.zizmor.sh/) and [actionlint](https://github.com/rhysd/actionlint) detect script injection and other risky patterns in workflow files and can run as a required status check on every pull request. Scorecard's `Pinned-Dependencies` check also accepts a version such as `uses: owner/action@v1.2.3` when that version is backed by a published immutable release, and it does not check whether Dependabot or Renovate is configured. Projects that require full-length commit SHAs need an additional check on the `uses:` lines of their workflows, and the `Dependency-Update-Tool` check covers the updater.
 
 ### Checklist
 
