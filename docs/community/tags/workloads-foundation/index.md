@@ -19,26 +19,26 @@ To define and advance practices and standards for fundamental cloud native workl
 
 | Name | GitHub | Organization | Term |
 |------|--------|--------------|------|
-| Marlow Warnicke | [@catblade](https://github.com/catblade) | NVIDIA | 2026-06-09 to 2028-06-30 |
-| Paco Xu | [@pacoxu](https://github.com/pacoxu) | DaoCloud | 2025-07-01 to 2027-06-30 |
-| Yuan Tang | [@terrytangyuan](https://github.com/terrytangyuan) | Red Hat | 2025-07-01 to 2027-06-30 |
+| Marlow Warnicke (Weston) | [@catblade](https://github.com/catblade) | SchedMD LLC | 2026-06-09 to 2028-06-30 |
+| Paco Xu | [@pacoxu](https://github.com/pacoxu) | DaoCloud Network Technology Co., Ltd. | 2025-07-01 to 2027-06-30 |
+| Yuan (Terry) Tang | [@terrytangyuan](https://github.com/terrytangyuan) | TensorScale AI, Inc. | 2025-07-01 to 2027-06-30 |
 
 ### Tech Leads
 
 | Name | GitHub | Organization | Term |
 |------|--------|--------------|------|
-| Hongcai Ren | [@RainbowMango](https://github.com/RainbowMango) | Huawei | 2025-07-02 to 2027-06-30 |
-| Kante Yin | [@kerthcet](https://github.com/kerthcet) | Hiverge | 2025-07-02 to 2027-06-30 |
-| Pavan Madduri | [@pmady](https://github.com/pmady) | W.W.Grainger | 2026-07-07 to 2028-07-06 |
-| Rajas Kakodkar | [@rajaskakodkar](https://github.com/rajaskakodkar) | Broadcom | 2025-07-02 to 2027-06-30 |
-| Stephen Rust | [@srust](https://github.com/srust) | Akamai | 2026-07-07 to 2028-07-06 |
+| kante yin | [@kerthcet](https://github.com/kerthcet) | hiverge.ai | 2025-07-02 to 2027-06-30 |
+| Pavan Madduri | [@pmady](https://github.com/pmady) | W.W. Grainger, Inc. | 2026-07-07 to 2028-07-06 |
+| Rajas Kakodkar | [@rajaskakodkar](https://github.com/rajaskakodkar) | VMware LLC | 2025-07-02 to 2027-06-30 |
+| Ren Hongcai | [@RainbowMango](https://github.com/RainbowMango) | Huawei Technologies Co., Ltd | 2025-07-02 to 2027-06-30 |
+| Stephen Rust | [@srust](https://github.com/srust) | - | 2026-07-07 to 2028-07-06 |
 
 ### TOC Liaisons
 
 - Alex Chircop ([@chira001](https://github.com/chira001))
+- Chad Beaudin ([@chadbeaudin](https://github.com/chadbeaudin))
 - Jeremy Rickard ([@jeremyrickard](https://github.com/jeremyrickard))
 - Joseph Sandoval ([@jrsapi](https://github.com/jrsapi))
-- Chad Beaudin ([@chadbeaudin](https://github.com/chadbeaudin))
 
 ## Meetings
 

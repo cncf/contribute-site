@@ -111,8 +111,8 @@ To become an organizer or learn more about current organizers, check the group's
 
 ### TOC Liaisons
 
-- Mauricio Salatino ([@salaboy](https://github.com/salaboy))
 - Kevin Wang ([@kevin-wangzefeng](https://github.com/kevin-wangzefeng))
+- Mauricio Salatino ([@salaboy](https://github.com/salaboy))
 
 ## Resources
 

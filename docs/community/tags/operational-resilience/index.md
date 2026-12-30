@@ -19,27 +19,27 @@ Observability, Management, Business Continuity, Resource Optimization, Cost Effi
 
 | Name | GitHub | Organization | Term |
 |------|--------|--------------|------|
-| Alolita Sharma | [@alolita](https://github.com/alolita) | - | 2026-06-09 to 2028-06-30 |
-| Carol Valencia | [@krol3](https://github.com/krol3) | - | 2026-06-09 to 2028-06-30 |
-| Saiyam Pathak | [@saiyam1814](https://github.com/saiyam1814) | - | 2025-07-01 to 2027-06-30 |
+| Alolita Sharma | [@alolita](https://github.com/alolita) | Apple Inc. | 2026-06-09 to 2028-06-30 |
+| Carolina Valencia | [@krol3](https://github.com/krol3) | krolcloud | 2026-06-09 to 2028-06-30 |
+| Saiyam Pathak | [@saiyam1814](https://github.com/saiyam1814) | vCluster | 2025-07-01 to 2027-06-30 |
 
 ### Tech Leads
 
 | Name | GitHub | Organization | Term |
 |------|--------|--------------|------|
-| Chad Crowell | [@chadmcrowell](https://github.com/chadmcrowell) | - | 2026-07-07 to 2028-07-06 |
-| Diana Todea | [@didiViking](https://github.com/didiViking) | VictoriaMetrics | 2026-07-07 to 2028-07-06 |
+| Chad Crowell | [@chadmcrowell](https://github.com/chadmcrowell) | Akamai Technologies | 2026-07-07 to 2028-07-06 |
 | Matt Young | [@halcyondude](https://github.com/halcyondude) | - | 2025-07-02 to 2027-06-30 |
-| Nabarun Pal | [@palnabarun](https://github.com/palnabarun) | Broadcom | 2025-07-02 to 2027-06-30 |
-| Niki Manoledaki | [@nikimanoledaki](https://github.com/nikimanoledaki) | Grafana Labs | 2026-07-07 to 2028-07-06 |
+| Nabarun Pal | [@palnabarun](https://github.com/palnabarun) | Broadcom Inc | 2025-07-02 to 2027-06-30 |
+| Niki Manoledaki | [@nikimanoledaki](https://github.com/nikimanoledaki) | Raintank, Inc. – Grafana Labs | 2026-07-07 to 2028-07-06 |
+| Virginia-Diana Todea | [@didiViking](https://github.com/didiViking) | VictoriaMetrics | 2026-07-07 to 2028-07-06 |
 
 ### TOC Liaisons
 
 - Chad Beaudin ([@chadbeaudin](https://github.com/chadbeaudin))
 - Faseela K ([@kfaseela](https://github.com/kfaseela))
-- Mauricio Salatino ([@salaboy](https://github.com/salaboy))
-- Mario Fahlandt ([@mfahlandt](https://github.com/mfahlandt))
 - Jeremy Rickard ([@jeremyrickard](https://github.com/jeremyrickard))
+- Mario Fahlandt ([@mfahlandt](https://github.com/mfahlandt))
+- Mauricio Salatino ([@salaboy](https://github.com/salaboy))
 
 ## Meetings
 

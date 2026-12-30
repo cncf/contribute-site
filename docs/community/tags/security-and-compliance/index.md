@@ -23,18 +23,18 @@ Security Hygiene, Policy-as-Code, Compliance, Auditing, Threat Modeling, Secure 
 |------|--------|--------------|------|
 | Evan Anderson | [@evankanderson](https://github.com/evankanderson) | Custcodian | 2026-06-09 to 2028-06-30 |
 | John Kjell | [@jkjell](https://github.com/jkjell) | Control-Plane.io | 2025-07-02 to 2027-06-30 |
-| Marina Moore | [@mnm678](https://github.com/mnm678) | Edera | 2025-07-01 to 2027-06-30 |
+| Marina Moore | [@mnm678](https://github.com/mnm678) | - | 2025-07-01 to 2027-06-30 |
 
 ### Tech Leads
 
 | Name | GitHub | Organization | Term |
 |------|--------|--------------|------|
-| Andrew McNamara | [@arewm](https://github.com/arewm) | Red Hat | 2026-07-07 to 2028-07-06 |
+| Andrew McNamara | [@arewm](https://github.com/arewm) | Red Hat LLC | 2026-07-07 to 2028-07-06 |
 | Justin Cappos | [@JustinCappos](https://github.com/JustinCappos) | New York University | 2025-07-02 to 2027-06-30 |
 | Maxime Coquerel | [@zigmax](https://github.com/zigmax) | - | 2026-07-07 to 2028-07-06 |
-| Sherine Khoury | [@sherine-k](https://github.com/sherine-k) | - | 2026-07-07 to 2028-07-06 |
-| Shuting Zhao | [@realshuting](https://github.com/realshuting) | Nirmata | 2026-07-07 to 2028-07-06 |
-| Yoshiyuki Tabata | [@y-tabata](https://github.com/y-tabata) | Hitachi | 2026-07-07 to 2028-07-06 |
+| Sherine Khoury | [@sherine-k](https://github.com/sherine-k) | Red Hat LLC | 2026-07-07 to 2028-07-06 |
+| Shuting Zhao | [@realshuting](https://github.com/realshuting) | Nirmata, Inc. | 2026-07-07 to 2028-07-06 |
+| Yoshiyuki Tabata | [@y-tabata](https://github.com/y-tabata) | Hitachi, Ltd. | 2026-07-07 to 2028-07-06 |
 
 ### TOC Liaisons
 
