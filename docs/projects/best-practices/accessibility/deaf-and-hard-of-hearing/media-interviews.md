@@ -3,6 +3,8 @@ title: "Media interview best practices for deaf or hard of hearing guests"
 date: 2024-02-20
 description: >
   Tips when doing media interviews with deaf or hard of hearing individuals
+sidebar_label: "Media organizations"
+sidebar_position: 4
 ---
 
 Accommodation needs will depend on the interviewee. Deaf individuals may use sign language or speak and lip-read, while hard of hearing interviewees hear but also rely on additional cues (e.g., lip-reading, captions). In-person or virtual interviews and podcasts present different opportunities and challenges, so please be sure to read through all relevant sections. 

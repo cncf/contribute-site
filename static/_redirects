@@ -41,8 +41,8 @@
 /accessibility/ /projects/best-practices/accessibility/ 301
 /accessibility/blind-and-visually-impaired /projects/best-practices/accessibility/blind-and-visually-impaired/ 301
 /accessibility/blind-and-visually-impaired/ /projects/best-practices/accessibility/blind-and-visually-impaired/ 301
-/accessibility/blind-and-visually-impaired/using-slack-with-a-screen-reader /projects/best-practices/accessibility/blind-and-visually-impaired/using-slack-with-a-screen-reader/ 301
-/accessibility/blind-and-visually-impaired/using-slack-with-a-screen-reader/ /projects/best-practices/accessibility/blind-and-visually-impaired/using-slack-with-a-screen-reader/ 301
+/accessibility/blind-and-visually-impaired/using-slack-with-a-screen-reader /projects/best-practices/community/resources-for-accommodations/using-slack-with-a-screen-reader/ 301
+/accessibility/blind-and-visually-impaired/using-slack-with-a-screen-reader/ /projects/best-practices/community/resources-for-accommodations/using-slack-with-a-screen-reader/ 301
 /accessibility/deaf-and-hard-of-hearing /projects/best-practices/accessibility/deaf-and-hard-of-hearing/ 301
 /accessibility/deaf-and-hard-of-hearing/ /projects/best-practices/accessibility/deaf-and-hard-of-hearing/ 301
 /accessibility/deaf-and-hard-of-hearing/best-practices-interviewing-deaf-hoh-candidates /projects/best-practices/accessibility/deaf-and-hard-of-hearing/interviewing/ 301
@@ -55,10 +55,20 @@
 /accessibility/deaf-and-hard-of-hearing/best-practices-interviewing-deaf-hoh-candidates/interviewer-and-hiring-manager-guide/ /projects/best-practices/accessibility/deaf-and-hard-of-hearing/interviewing/interviewer-and-hiring-manager-guide/ 301
 /accessibility/deaf-and-hard-of-hearing/conference-best-practices /projects/best-practices/accessibility/deaf-and-hard-of-hearing/conference-best-practices/ 301
 /accessibility/deaf-and-hard-of-hearing/conference-best-practices/ /projects/best-practices/accessibility/deaf-and-hard-of-hearing/conference-best-practices/ 301
-/accessibility/deaf-and-hard-of-hearing/live-captions-for-community-events /projects/best-practices/accessibility/deaf-and-hard-of-hearing/live-captions-for-community-events/ 301
-/accessibility/deaf-and-hard-of-hearing/live-captions-for-community-events/ /projects/best-practices/accessibility/deaf-and-hard-of-hearing/live-captions-for-community-events/ 301
-/accessibility/deaf-and-hard-of-hearing/tips-when-attending-or-speaking-at-a-conference /projects/best-practices/accessibility/deaf-and-hard-of-hearing/tips-when-attending-or-speaking-at-a-conference/ 301
-/accessibility/deaf-and-hard-of-hearing/tips-when-attending-or-speaking-at-a-conference/ /projects/best-practices/accessibility/deaf-and-hard-of-hearing/tips-when-attending-or-speaking-at-a-conference/ 301
+/accessibility/deaf-and-hard-of-hearing/live-captions-for-community-events /projects/best-practices/accessibility/live-captions-for-community-events/ 301
+/accessibility/deaf-and-hard-of-hearing/live-captions-for-community-events/ /projects/best-practices/accessibility/live-captions-for-community-events/ 301
+/accessibility/deaf-and-hard-of-hearing/tips-when-attending-or-speaking-at-a-conference /projects/best-practices/community/resources-for-accommodations/tips-when-attending-or-speaking-at-a-conference/ 301
+/accessibility/deaf-and-hard-of-hearing/tips-when-attending-or-speaking-at-a-conference/ /projects/best-practices/community/resources-for-accommodations/tips-when-attending-or-speaking-at-a-conference/ 301
+
+# Accessibility pages reorganized into Deaf & Hard of Hearing and Blind & Visually Impaired groups
+/projects/best-practices/accessibility/deaf-and-hard-of-hearing/live-captions-for-community-events /projects/best-practices/accessibility/live-captions-for-community-events/ 301
+/projects/best-practices/accessibility/deaf-and-hard-of-hearing/live-captions-for-community-events/ /projects/best-practices/accessibility/live-captions-for-community-events/ 301
+/projects/best-practices/accessibility/media-interviews /projects/best-practices/accessibility/deaf-and-hard-of-hearing/media-interviews/ 301
+/projects/best-practices/accessibility/media-interviews/ /projects/best-practices/accessibility/deaf-and-hard-of-hearing/media-interviews/ 301
+/projects/best-practices/accessibility/deaf-and-hard-of-hearing/tips-when-attending-or-speaking-at-a-conference /projects/best-practices/community/resources-for-accommodations/tips-when-attending-or-speaking-at-a-conference/ 301
+/projects/best-practices/accessibility/deaf-and-hard-of-hearing/tips-when-attending-or-speaking-at-a-conference/ /projects/best-practices/community/resources-for-accommodations/tips-when-attending-or-speaking-at-a-conference/ 301
+/projects/best-practices/accessibility/blind-and-visually-impaired/using-slack-with-a-screen-reader /projects/best-practices/community/resources-for-accommodations/using-slack-with-a-screen-reader/ 301
+/projects/best-practices/accessibility/blind-and-visually-impaired/using-slack-with-a-screen-reader/ /projects/best-practices/community/resources-for-accommodations/using-slack-with-a-screen-reader/ 301
 
 # Maintainer content reorganized
 /maintainers/community/contributor-growth-framework /projects/best-practices/community/contributor-growth/ 301

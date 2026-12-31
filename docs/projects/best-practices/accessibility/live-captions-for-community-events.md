@@ -1,6 +1,8 @@
 ---
 title: "Live Captions for Community Events"
 description: A free, open-source live captioning tool
+sidebar_label: "Event: Live captions"
+sidebar_position: 1
 ---
 
 Including captions at small and local events with limited budgets can feel like an insurmountable challenge—it's just too expensive. But without captions, your event risks being inaccessible or difficult to follow for some attendees. Captions benefit a wide range of people: while they are essential for deaf and hard-of-hearing individuals, they also provide significant value to neurodiverse people and non-native speakers. Accessibility matters, and we want to offer a cost-effective solution that ensures that any event can be inclusive, no matter the budget.

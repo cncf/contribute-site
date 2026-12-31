@@ -1,6 +1,8 @@
 ---
 title: "Tips for deaf/hoh conference attendees"
 description: Tips when attending or speaking at a conference that doesn't provide proper accommodations
+sidebar_label: "Deaf & HH conference attendees"
+sidebar_position: 2
 ---
 
 Conference organizers don't always fully understand the needs of deaf and hard of hearing attendees or speakers. As a result, conferences tend to have little to no appropriate accommodations, creating a vicious cycle of fewer deaf and hard of hearing individuals attending and speaking at events.
@@ -24,3 +26,8 @@ But to change that, you need to — not only show up — but also be transparent
 8. **Provide a heads-up to the interpreters**.If you are working with interpreters, send them the slides, including speaker notes and the [CNCF Glossary](https://glossary.cncf.io/) (or any relevant glossary), in advance. Also, ensure they know the speaker(s)'s sign name.
 
 There are many small things you can do to help bring change. While it might be frustrating and draining having to do that repeatedly, it is necessary if we want to change the status quo. Conference organizers want to welcome everyone but need to learn how. So don't be afraid to speak up. It's important for you and the next generation.
+
+## Related guides
+
+- [Best practices for an inclusive and welcoming conference](../../accessibility/deaf-and-hard-of-hearing/conference-best-practices.md)
+- [Regional and Linguistic Nuances](../../accessibility/deaf-and-hard-of-hearing/regional-and-linguistic-nuances.md)
