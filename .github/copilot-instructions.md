@@ -147,10 +147,10 @@ Be very strict with the instructions in this section:
     subprojects, and for the names and affiliations of TAG chairs and tech leads
 - When modifying any page that lists people, positions, or affiliations, verify
   against these files and update the page accordingly; if the upstream data is
-  outdated, also submit a PR to @cncf/.project or @cncf/toc to correct it.
-- Do not edit the lists of TOC members, TAG chairs and tech leads, and TOC
-  liaisons on the TOC, TAG, and TCG pages. They are generated from
-  `committees.yaml`, so submit a PR to @cncf/.project instead.
+  outdated, submit a PR to @cncf/.project or @cncf/toc to correct it first.
+- Automation outside this repository makes the lists of TOC members, TAG chairs
+  and tech leads, and TOC liaisons on the TOC, TAG, and TCG pages match
+  `committees.yaml`. It overwrites any other change to these lists.
 
 ## Style Guide
 
