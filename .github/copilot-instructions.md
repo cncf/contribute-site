@@ -139,11 +139,18 @@ Be very strict with the instructions in this section:
   circumstances propose code that breaks the build.
 - Always ensure that the vocabulary and definitions for everything you create
   match the official definitions in @cncf/glossary
-- Use https://github.com/cncf/toc/blob/main/tags.yaml as the source of truth for
-  individuals who participate in CNCF activities. When modifying any page that
-  lists people, positions, or affiliations, verify against this file and update
-  the page accordingly; if the upstream data is outdated, also submit a PR to
-  @cncf/toc to correct it.
+- Use these files as the source of truth for individuals who participate in CNCF
+  activities:
+  - https://github.com/cncf/.project/blob/main/committees.yaml for TOC members,
+    TAG chairs and tech leads, TCG organizers, and TOC liaisons
+  - https://github.com/cncf/toc/blob/main/tags.yaml for the leads of
+    subprojects, and for the names and affiliations of TAG chairs and tech leads
+- When modifying any page that lists people, positions, or affiliations, verify
+  against these files and update the page accordingly; if the upstream data is
+  outdated, submit a PR to @cncf/.project or @cncf/toc to correct it first.
+- Automation outside this repository makes the lists of TOC members, TAG chairs
+  and tech leads, and TOC liaisons on the TOC, TAG, and TCG pages match
+  `committees.yaml`. It overwrites any other change to these lists.
 
 ## Style Guide
 
