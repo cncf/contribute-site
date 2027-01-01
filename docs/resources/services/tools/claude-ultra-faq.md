@@ -1,4 +1,5 @@
 ---
+sidebar_position: 2
 title: Claude Ultra for CNCF Maintainers FAQ
 description:
   What happens when you redeem a Claude Ultra code and already have a Claude

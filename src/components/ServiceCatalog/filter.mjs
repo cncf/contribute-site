@@ -1,4 +1,19 @@
+import { CATEGORIES } from './categories.mjs';
+
 export const MATURITY_LEVELS = ['sandbox', 'incubating', 'graduated'];
+
+const CATEGORY_IDS = new Set(CATEGORIES.map(({ id }) => id));
+// Bookmarks may still use the category IDs from before the Resources refresh.
+const CATEGORY_ALIASES = new Map([
+  ['dev-tools', 'tools'],
+  ['ci-infra', 'infrastructure'],
+  ['program', 'support'],
+  ['legal', 'governance'],
+  ['docs-design', 'growth'],
+  ['marketing', 'growth'],
+  ['events', 'growth'],
+  ['training', 'growth'],
+]);
 
 export const EMPTY_FILTERS = Object.freeze({
   q: '',
@@ -36,9 +51,11 @@ export function filterServices(services, filters = EMPTY_FILTERS) {
 
 export function filtersFromSearch(search) {
   const params = new URLSearchParams(search);
+  const savedCategory = params.get('category');
+  const category = CATEGORY_ALIASES.get(savedCategory) ?? savedCategory;
   return {
     q: params.get('q') || '',
-    category: params.get('category') || '',
+    category: CATEGORY_IDS.has(category) ? category : '',
     maturity: (params.get('maturity') || '')
       .split(',')
       .filter((level) => MATURITY_LEVELS.includes(level)),

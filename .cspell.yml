@@ -1,0 +1,45 @@
+version: '0.2'
+useGitignore: true
+files:
+  - '*.md'
+  - 'docs/**/*.md'
+  - 'blog/**/*.md'
+words:
+  - CKAD
+  - CLOMonitor
+  - CLOTributor
+  - CloudNativeCon
+  - CLOWarden
+  - Credly
+  - DevStats
+  - Dosu
+  - DSOS
+  - Fastly
+  - Forrester
+  - GitVote
+  - HackerOne
+  - Holopin
+  - Jepsen
+  - Kapa
+  - KCNA
+  - Keybase
+  - KubeCon
+  - Kusari
+  - livestreams
+  - LLMs
+  - mentees
+  - mentorships
+  - OSPO
+  - OSPOs
+  - Phippy
+  - runbook
+  - servicedesk
+  - SignalWire
+  - Sourcegraph
+  - TechDocs
+  - Vitess
+overrides:
+  - filename: 'blog/*.md'
+    # Author keys are GitHub handles, not prose.
+    ignoreRegExpList:
+      - '/^authors:[ \t]*\[[^\]]*\]/gm'
